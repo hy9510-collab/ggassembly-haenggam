@@ -1,6 +1,10 @@
 {
-"updated": "2026-12-29 13:07",
+"updated": "2026-12-30 11:27",
 "runs": [
+{
+"at": "2026-12-30 11:27",
+"added": 239
+},
 {
 "at": "2026-12-29 13:07",
 "added": 240
@@ -236,13 +240,2563 @@
 {
 "at": "2026-11-01 09:43",
 "added": 52
-},
-{
-"at": "2026-10-31 10:26",
-"added": 105
 }
 ],
 "items": [
+{
+"title": "국가유산청, 석가모니 일생을 담은 ‘포항 보경사 영산회상도 및 팔상도’ 보물 지정 예고",
+"source": "뉴스미터",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE41WHhoMUlnVjVyNV93MWQtbXpyUUlQSnh5YXNNZ2NiYlFpVjNYakMxVlFoMk9BQl9FMEQ1S2RRa01mOWdLM3V1azU5enB6QnBl?oc=5",
+"date": "2026-12-30",
+"time": "11:25",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "경콘진, 경기바다 해양환경 보전 우수기관 선정…경기지사 표창 수상",
+"source": "프레시안",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OMnM3ZlNQN1hreUdGYi1HazRfQjZUWUF3NHBvY21QbThqY1Q1X2J0QXVIMjZscG91SDduUDJody1EMnMyQXJLaGpYa2o2OHdBR1VESkVjOTgtQnpicTBZU2lyWFEtdE1LcXU4?oc=5",
+"date": "2026-12-30",
+"time": "11:19",
+"first_seen": "2026-12-30",
+"units": [
+"a-gcon"
+],
+"tags": []
+},
+{
+"title": "경기관광공사, 새해 첫 여행지로 '다크투어리즘' 명소 6곳 추천",
+"source": "아주경제",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vZWtXTTBhNnZGeG5OS21PcWhzUmV3Z3dwREpoa3duUWp3a1ViTnp3MS1iOTQxMFI0RlFOaUZBM2haXzZQOENNV09VMXFjNmxBMnZFQmFSUmFqZw?oc=5",
+"date": "2026-12-30",
+"time": "11:18",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour",
+"a-gto"
+],
+"tags": []
+},
+{
+"title": "‘인격권 보호’ 표준계약서 뒤에…BJ 계약서엔 3천만원 위약금 청구서",
+"source": "공감신문",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ba0ZOSlRUcTZfRjZtVHp0cTYwQmxZYWswbjhHR3RnZ2lNWjhDRk05SlhscGF6WDYybll5MExLSWU0Z1RSUVFZbkRRWXdhLS1Gc2lyQ0ptNldsYTlrM2Vja1BpLUZnZkU?oc=5",
+"date": "2026-12-30",
+"time": "11:17",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "경콘진, '경기바다 함께해' 우수기관 선정",
+"source": "일간경기",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xSFUwUlJjVXVwcS1TRG1UR25mWkJlLXFlSFZMMDRadVhHM0RhdnNIWFd4UDZOd1pHZ1prX3owbHpGVEFWOHZ3ak02VXltNmNkREI1V1V2OUFLVlZqeFRqLVF3SE9udGJv?oc=5",
+"date": "2026-12-30",
+"time": "11:07",
+"first_seen": "2026-12-30",
+"units": [
+"a-gcon"
+],
+"tags": []
+},
+{
+"title": "재정난 서해구, 문화재단·시설관리공단 ‘기관장 없는 운영’ 추진",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6NGtwdnNCOGZ2eno3THdMai1Ea21GUWZCZHJFT0VxVXZRdjBwbG94T0V1VVdQbDdvV0lua0JraHVSQlNQbmxlYjM2RERxa3JFX1VPTEFhYW5Oalp6NFFPUldR?oc=5",
+"date": "2026-12-30",
+"time": "11:03",
+"first_seen": "2026-12-30",
+"units": [
+"f-local"
+],
+"tags": []
+},
+{
+"title": "경기콘텐츠진흥원, ‘2026년 경기바다 함께해(海)’ 우수기관 선정",
+"source": "사회적경제뉴스",
+"url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9rT1RyeHVCcGR2Y0lPeXk4SEVNQWxfSWJJZzJPczdjclJleVBpTm5EOWtiWXpFaVJoV0NIZ3dBQQ?oc=5",
+"date": "2026-12-30",
+"time": "10:57",
+"first_seen": "2026-12-30",
+"units": [
+"a-gcon"
+],
+"tags": []
+},
+{
+"title": "[그래픽 뉴스] 최우선 국정과제 ‘민생경제 활성화’",
+"source": "스트레이트뉴스",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xQjgwZDNwRmttalRsc3hQaDNRRXhiYUtZRXIzWnhMTVJaMHZiamQ5UzUxMUQtSG9ZZzNWaWVYdlVELXNzYmxpSUJjRkpfb0xLbG13b25UZGt6SmxscXlybXFOa3FXTnZSWnFNbWp3bi02SE3SAXdBVV95cUxPNm9Vb1ZyTHBtMUlxaHpJV2xhdi1xMUtnb2Rfd3R2TnNmTHhma3FlX0JHWmJleWRyZzhjeTdyQTliOUhmU2I0cFRpVDJENU80czJmNE1fNnlsMk1lUWNIQk1NM0p1eWVJZ3plQ1VUaTd4SllTbXVTUQ?oc=5",
+"date": "2026-12-30",
+"time": "10:55",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "[이창근의 헤디트] 문화도시, 2028년을 설계할 때",
+"source": "지디넷코리아",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xSjlKUHRXZC1vN2dudjlEVlZQZXdQU2RxYzFqXzdqbFVuMi1tcGlpRlZyLW9Dc3M4eTB5THdKNHdpclJqSl9vZW5tb2FjaHE1LTFYZmNR?oc=5",
+"date": "2026-12-30",
+"time": "10:53",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "방한관광객 역대 최다…문체부 직원 58명에 9400만원 포상",
+"source": "뉴시스",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BRXBHRVlSMXQzU0t2eHpyZExrX0oyUmt5cWdZbllFUVc1aVhyLW5iUlNUQklFRlpzRXVaMEc2M3cyaVVqemZ3X1ZMZ3BvMnJRSGNmSzRHdmVXdXdMajhMa9IBeEFVX3lxTFAxcHpDaVRoYmNwX3QtWjZ1M2NiUV9rNTlpdDFEMVRjeWhsTkg4V0NhR0o4SEE0aGlyWTVRQ25wUm5hdl9MUzBSZmpqek1kcjFLTmxtWUd4OWd6bnl2eGx6Yy1hQmtOX2ZaTWpHaUFtUEt2TXppVUpEWA?oc=5",
+"date": "2026-12-30",
+"time": "10:41",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
+"title": "전주시, 내년 청년문화패스 도입…월세·자기개발비 확대",
+"source": "연합뉴스",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Y1RES0R1STlGUU1JQlZITzI2b2lnS3F1OGZIVHFocjJ2SkpiQ0JYZkZaWU9LdVJ5VlQ3OHhtWlo0V1MxQzRacmlrb1RrcXBOOE1TdjZDaDdNODDSAWBBVV95cUxNbjA2cFU5dDJ3RzJja3ZjdUdRTWJVMjF4NXZ6bGNhWmxFSGNZU1gyTXVHUHJxVHZUaTc5VGZwVmUxMmh3b00xV2VTX1ZTLTlvMkhxODhoelgzWnU2eHpObXo?oc=5",
+"date": "2026-12-30",
+"time": "10:40",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "서로 다른 색깔로 물들이는 세상… 경기도어린이박물관 상설 ‘깔깔 예술 행성’",
+"source": "중부일보",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zNW1tVHBOV1RaRFZMek9RdF94dHplVmI3SmZJX1F1bXNRQ1VQX2cza2wzYUxNQkF5VWVzbEMySFNuZExKdWhJbHdUM1F1R3BCMmM4aUIydFBpcHIxd1RvZnFpU201Qks4SkZqWnB3?oc=5",
+"date": "2026-12-30",
+"time": "10:36",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "한국 웹툰 작가·전문가, 이탈리아 교류 추진…웹툰산업협회·HaruToon 협약",
+"source": "뉴스탭",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNjFwMDNyUnJpN09uci16RGhOLXFRcmQzcWZSa2JnWlRabGMwMlhsaXowWFFRNmlRRjhUcTYxU0szUDkzVGJDNW0xY3hMWW5qUXNDSlBmVi1lbVU4Z3l6b2t3QWZRSm9uQmpjOA?oc=5",
+"date": "2026-12-30",
+"time": "10:35",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "군포국민체육센터, 시니어 맞춤형 수영 확대 운영",
+"source": "경기도민일보 미디어",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xbE9Vc2plUGRJOEpyT3cxX3piV3dKWVAxV2dHbXczQUotR2liQmFMdlNKa0FQaktKcW1ycUk1T0VnazJiOFJ4OS00TlRUMTVkUVlyUWFnLThnS3RfVXdwdFVqdjY2ME90WUE?oc=5",
+"date": "2026-12-30",
+"time": "10:25",
+"first_seen": "2026-12-30",
+"units": [
+"d-sports"
+],
+"tags": []
+},
+{
+"title": "경기문화재단, 뉴욕서 《흐림의 역설(Blur Paradox)》 선보여",
+"source": "경기핫타임뉴스",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNzZ1NVp0VVNaQ2pTam5iWTRrdFZ5MWxTdktOMnJHeUI5RTV6NXdNTXRKbHE2R3JRTm1Ta2dUX2xCWGVMc0gyMm5UVFVRNC1EOWFLc0VmMXNOaEk1eVRidUdsOGdEdlU?oc=5",
+"date": "2026-12-30",
+"time": "10:10",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "고창문화관광재단·고창문화도시센터, 겨울 별빛마을 축제 연계 특별공연 성료",
+"source": "한국시사경제",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxMlNkT2dBeFNHdGUzdVVYdEt6MWg3MzBYa29FS0dnbEUzbVlWWU5PQVZzcEZmRHV0Y05xM1ZGNGlrYmFncGpER1FkaC1sMDFDZFR3bUpOb1ViQkJJbnF3cldhTWxsTFBHdEE?oc=5",
+"date": "2026-12-30",
+"time": "10:10",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "광양 용지 큰줄다리기, 주민들의 노력으로 전남광주시 '무형유산 지정'",
+"source": "더팩트",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YNTE4M3g1NTF3ZjBPRmxneHMxWGNiSmFRaUZpV1BSSG5SUko1QXFPVWFUcHVTSmJfdGtBTFpwOUc1VWxiQi1oVG9oc2lVX2lXWENZVGQ4a0dNLTTSAVZBVV95cUxOOVBOTzQxZGptZHIwYnp0WWNpa0JjT0gyLUlrTlZIWGRkQzBDclNHZERmZXlmZHcxLVJ0ZDVSVFo1em82LW9NUWZqTHJ4M0dpdHdlcmZZZw?oc=5",
+"date": "2026-12-30",
+"time": "10:09",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "저작권 침해 불법사이트 이용률 35.8%에서 26.7%로 감소",
+"source": "유스연합",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqbVVnXy1GSFpRQkVKdUpMUGJWVXR2Y1Npcm11OGtoU3dDTW9uSk1DY1ZGenF4M2ZVM25McG1YdWUzTWxvN3RUbXp5Qm5UMUI5SWM0?oc=5",
+"date": "2026-12-30",
+"time": "10:08",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 전국체전 6연패 결실…유공자 61명 표창",
+"source": "비즈월드",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFbVBtSDdZblgxcW1pa3dXRHNJQm5jRU94ejVadTRDVkRJNVhDZlBkc2ZUNGh5ejNVekt0MDVJdExHMGtTRGMyVDUxS2hGWVI5SDU4QndBb1c2Y3BnUF9RUXFxQmtNMDY3alE?oc=5",
+"date": "2026-12-30",
+"time": "10:07",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "경기도미술관, 20주년 맞아 ‘모두를 위한 미술관’ 가능성 입증",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lcWJHS3Y5T3lhRC1OLUpPMTVQbGZYWEV1Y2N0NEdNa1dVYkRyQmZoNGVKT29uei1ZYTJmYzh6aml5dmdVZnBFNEFOTUhad0hNa3B2c3laZlYxR3JWanNkOHJn?oc=5",
+"date": "2026-12-30",
+"time": "10:05",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "국가유산청, 유네스코 세계유산위원회 개최 유공 포상…이병현 의장 은관문화훈장",
+"source": "서울문화투데이",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5WUVoQUxzNmpvelEtYTViYnVkTER6WHk0SDFUZ0loMWZLRll4M0pqTnhPbmpkS3JiOW9Bbmx4NlEtUllzNHMwQ29lclRNWWVqeHh4aXpuS0NwWncwVF9tZUhaMDA3RXRIWVJZ?oc=5",
+"date": "2026-12-30",
+"time": "10:05",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "‘우리가 몰랐던 경기도의 시간 속으로’…경기관광공사,‘다크투어리즘’ 6곳 선정",
+"source": "서울신문",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSemo4MFJFbEE4S1ZGZktPbXlJbWxyT3BTVDBqbGNrc19OUnpXaTdXZlZTTjBRazk3OG0tOEswX2xoNXFmdVIzUVNCNzZ1RmdpSDloZFVIRExMM3VTNUZxd3paM29nbjdXMXBV?oc=5",
+"date": "2026-12-30",
+"time": "10:02",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour",
+"a-gto"
+],
+"tags": []
+},
+{
+"title": "경기관광공사, 아픈 역사를 기억하고 평화를 만나는 새해 여행…2027년 1월 다크투어리즘 명소 6곳 선정",
+"source": "월드장애인사랑뉴스",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rMGNDdWxPRVRJSFlNRTVjX0tPV2FYbVNRdFJ1WUpVc1dBclFJWDZid1RZd3B6ckdjMnNnN2dMS1c3UDNKdFQ2U3RyVGp3ZDRtdVk4WWJleTdhdmNIcVBuNGtjcDY2TlA4YUVEd0pUaw?oc=5",
+"date": "2026-12-30",
+"time": "10:01",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour",
+"a-gto"
+],
+"tags": []
+},
+{
+"title": "'학교 체육시설 개방 막나'...인천 교육계·체육계 입장차",
+"source": "경인방송 뉴스",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GRGh1YlQ1VDBiRlFnLXdLeGtwblp2c0hCRlpIc0h3SFhXc0txSVJyVHVmZF92OWkzaHJmalJwQldGVndQaXpZcDh3TTFnNVlORURVY3NJRFpBSlVGbGo5eUZUaU7SAWhBVV95cUxPemxTdm1aXzBteHltS1QwZVR3MDRjZktGWFdSc0xoLTVhbkNseFdQWHJ5eEdJeDJBVFM0bnJjdHZ3TzNJN0w0eld1M0FBRld5Vmg2Rzgtc2JxWnNfUFktOXRfaks2cTZBUA?oc=5",
+"date": "2026-12-30",
+"time": "10:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 체육 유공 시상식 개최...2027년 전국체전 성공 개최 다짐",
+"source": "경인매일",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xaG1VWDdkTE5leGhINFN4bXM1T3EwcmUxMUpmZDJwY3RSYUJLQlpKdFp4ckFYYUlPX1NYSGFhd0UxelZpaDg3d0tGQmUwY3FGZklnNUpjOTZpZm9WbXdlU21LdDd5Q2M1?oc=5",
+"date": "2026-12-30",
+"time": "09:53",
+"first_seen": "2026-12-30",
+"units": [
+"d-games",
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 장애인체육 발전 유공자 61명 표창",
+"source": "신아일보",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fS0hkR3c0RzZ4RDhuQmpRaU01MmgyWlVxazVfWU5UM1BUOFN6OGN0S0Q3WUxmQzEtbjNrRGQ3TmpBSVgtM3RmRHhQSGVsSFpLZHhSbFZfVzFkaER3Z19nZS1nQ1B4N0pWcjNCRjZ0bi0?oc=5",
+"date": "2026-12-30",
+"time": "09:51",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "‘표준계약서’ 간판 뒤에 숨은 수천만 원 위약벌…인터넷방송 불공정 계약 실태",
+"source": "https://www.sisaworld.kr/",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3LWZ4ZFRaLVplUVVtVkVFUmNMSEJLdThPQWpEQWZhY21BTzVobHFRVWVJUy1aS1VxVEltNDAxZHE2XzN5eHhadEpEQjhxTVRESWphWnZKZW9HTkk4ZjdiMTBJMXUta3pIeXc?oc=5",
+"date": "2026-12-30",
+"time": "09:51",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "(재)평창관광문화재단, 지역축제 연계 외국인 관광객 유치 인센티브 지원",
+"source": "영서신문",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IUzE0QTRtVmZFakJfaU1TaUQyS0s4RXhNREZ1alFuN3lIUjc1LTZMaTdUUmY1QktxaFBkVElya3ZZSlFBcTFvcWx6Z2M1NFpQdkx2ZVBHeDA5MTVHbGl4NFJSazNaaFBxMmFz?oc=5",
+"date": "2026-12-30",
+"time": "09:45",
+"first_seen": "2026-12-30",
+"units": [
+"f-local"
+],
+"tags": []
+},
+{
+"title": "구리시, '2027년 문화유산 활용 프로그램' 운영…망우·아차산·무형유산 연계",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xclN1bktUaFNvNmFfdDZDbVo3a2M4ZzZOQ2owU1RDam9YUktQamVNdC1za3pxNjNEcXRnVzBoTzFyS2R1UW9SM0VyLW9pc1d4a2RTVHpfdkZGOUN2NkxTYWdn?oc=5",
+"date": "2026-12-30",
+"time": "09:44",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 2026년 장애인체육 유공 시상식 개최",
+"source": "인천일보",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPQ0I1LXJsLThCTFEtdzlQamJVS3JzOHljWlFxSkdrMFQ2a1NWM25mbllBb1FPY3pMY0hoSFVrUHJfbVppTzBQT0s3Sm5JMmlZRG8wa0dwX2NjZ3Zmam5MaC1KRDlPQUs4bDRhbUphQjg?oc=5",
+"date": "2026-12-30",
+"time": "09:41",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "국가유산청, 도난 후 환수한 보경사 불화 등 8건 보물 지정 예고",
+"source": "경남미디어",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xQUZtV2pwaG1oOGUwVC0tSGlLRGM2TXZwTHlUcWVpdWFVaGI2NjUtNS1RWThuLVllMy1Jdjd2TjFtQUtDWldyck9Ra1FhbThaY0VHclRCQW9FSTBWYzhxdWhwSWRBVnJHUFpj?oc=5",
+"date": "2026-12-30",
+"time": "09:39",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "고창문화도시센터, 문화예술로 함께한 한 해 성과 공유…군민과 만드는 치유문화도시 고창",
+"source": "중도일보",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkejZ3Z2NsLWFjRXE1YnZuTFdNc0FXMUFWQWxCUi1JUmU5YjEwbWVteFU2WW5nckFpTHJVRERBUXZ1dUNJNmJYeUE1TFR6RDkxNEJlaXFTOHJENDc2YkNKM2N6azU?oc=5",
+"date": "2026-12-30",
+"time": "09:37",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "경기콘텐츠진흥원, 경기바다 정화 공로 경기도지사 표창",
+"source": "뉴스아이이에스",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54XzBjVFRud3RrRG4xVFBxRHBSN3h1MHBMTmtWaGowekJnN2pYN002UllBNTZsVGxhUkktdVhTcDJqRmdVWWtNVm5JMlNPOGV3ZDJLajMyYldBLWJxMkRuUVhEbWYxbkV6MFJwOENB0gFyQVVfeXFMTzlPTzVwU1NLaFpmWDE1NV9Dd0d5ZEw3REdpZnFROTNtVXN0LWs2dVp2ckRIQlpzTVNiRTFuMzc3ZS1oOEMxTXhDdXpJeDhJQmZkQzFEelY3aUpJeUc3dHI2X2pYR1NicVVONklaUDFNVW13?oc=5",
+"date": "2026-12-30",
+"time": "09:32",
+"first_seen": "2026-12-30",
+"units": [
+"a-gcon"
+],
+"tags": []
+},
+{
+"title": "경기관광공사 \"아름다운 풍경, 그 이면의 기억\"",
+"source": "www.mediatoday.asia",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBqWWcwTFVLR082Y3RVaXA1YlR4RTJMZ3F2RUJmZVNnNXRST2NXOV9hSk1NZloyWVg4RjZuMDR5c0l1VGpXWWt6V0Rn?oc=5",
+"date": "2026-12-30",
+"time": "09:28",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour",
+"a-gto"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, ‘2026년 경기도 장애인체육 유공 시상식’ 개최…전국체전 6연패 결산",
+"source": "청년투데이",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdXllZlk1dDRtWm96YWJSNFBEdEk0MnRjbDN2b3FUMVpQRHlGWHVxeFpqZk9FOW1TcFNGcm5DblpHTjBFYXpVSURmc0tVRXhNY2JDQ19DWXhnWWJGUFJnOUVZTzhhMHVyTmc?oc=5",
+"date": "2026-12-30",
+"time": "09:17",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "방한 관광객 역대 최다 2,260만 명 달성",
+"source": "바끄로뉴스",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rWU1nYzNQcmhZLXhkeG4tdlhhSDhrSzdicUlZaWtTckRwRGI3QVR5dEZrNkFsNDdRVkdZNjd2c3JkQjY4aDZqOUZGcnA2akFpaXBjQ3BKckE5TndfVDgxb2lkNS1Qc2s?oc=5",
+"date": "2026-12-30",
+"time": "09:16",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
+"title": "방한 관광객 역대 최다 2,260만 명 달성 등 문체부 주역 58명에게 특별성과 포상",
+"source": "서울Pn",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03N1FYVS1tdUluMlJuNWI5cjk2LTlOb0FnZV9kRXE2aV9iaVBpbEpoZFoxTTRGbmxVZTU5cFllUS03eFB5VWlkeUZSM3JjWEtYUnNhdFFQcDlwRDA1OFJkd193?oc=5",
+"date": "2026-12-30",
+"time": "09:08",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour",
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "강유정 장관, 이스포츠 선수 만나 권익 보호 방안 논의",
+"source": "문화체육관광부",
+"url": "https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22940",
+"date": "2026-12-30",
+"time": "09:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"보도자료"
+]
+},
+{
+"title": "모두의 일상을 이롭게 이끄는 공공디자인을 조성한다",
+"source": "문화체육관광부",
+"url": "https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22938",
+"date": "2026-12-30",
+"time": "09:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"보도자료"
+]
+},
+{
+"title": "불법사이트 긴급·접속차단 제도 시행 이후 불법사이트 이용 경험 응답자 74.4%가 이용 중단 또는 감소",
+"source": "문화체육관광부",
+"url": "https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22937",
+"date": "2026-12-30",
+"time": "09:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"보도자료"
+]
+},
+{
+"title": "[현장] 조인성, 세 작품 세 얼굴…영평상 이어 춘사국제영화제 남우주연상",
+"source": "열린뉴스통신",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNDRDWXFXTXJBbjJZYkNFM0pqVkZKY2RZbHV2czBmeDRUempGUDEtUzhnRDNCWnhLbmM4VkNtdWZlRHVzQnJ0ajhhaVl0UFhDa1lwckpKWXlhd3lUY3F0dVU1V01Bdw?oc=5",
+"date": "2026-12-30",
+"time": "08:57",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "모두의 일상을 이롭게…문체부, '공공디자인 진흥 종합계획' 발표",
+"source": "뉴스핌",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yWERPa3NYLXlxUWRzR2RyS0JGWk1FQTNJVFNqRXBaVFBRVXBzeV9fLWN6cGRWVkFDTnhicUY1Vmo3S1A3YXkzbm5mQ1dadGo3aUJOemFIZV9jTnhl?oc=5",
+"date": "2026-12-30",
+"time": "08:15",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "인천시, 5개년 '지역문화진흥' 뼈대 짠다",
+"source": "m.ctnews.kr",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rVXVXMUQ2TGJmTHpHVW9jMFVNYktaWXdiUnJubjhjNlBMQUZRTTkyeXc4cHloUUdSQVBHVHdBZmYzTzczVVBjRGRybUxGby1H?oc=5",
+"date": "2026-12-30",
+"time": "07:58",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "강원문화재단, ‘강원다운작품개발지원’ 3년간의 창작 성과 공유",
+"source": "경기인터넷신문",
+"url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pMmV4NFJZWWlUQUprX0lPT2JwMkk3SnNZTVRabndwRXJKNTR6SERIZ0VTbm5rRWhrV3dSOUptV1ZJS3hzN3gw?oc=5",
+"date": "2026-12-30",
+"time": "07:52",
+"first_seen": "2026-12-30",
+"units": [
+"f-local"
+],
+"tags": []
+},
+{
+"title": "유산청 \"한양의 수도성곽' 지구 밖 개발은 세계유산영향평가 대상 아니다\"",
+"source": "뉴스1",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MZ3l2VnQ5M001cVAyQW8yVmptVU1uTGdrNUthU0RQWHFMbUlQQ2dRcmI3cGtLSTB2RUtkMXJ6T1o4QVNpUGZ5UmZSYW5BcVZhQlFSblVwS2cxdUlxb1BrcTlJdnoyb1Rs?oc=5",
+"date": "2026-12-30",
+"time": "07:24",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, ‘장애인체육 유공 시상식’ 성료",
+"source": "스포츠서울",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOend4YzdOY3V2LVNQOHZIYnZ0cUZfSmdNbV9zNXhLOFZYUlZnS3dpcERxY2VvalBraWw3cVJvWDRMa3lpZGFxTVVLWGVqRWF1dkZmUDdXZUU?oc=5",
+"date": "2026-12-30",
+"time": "07:16",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "경기콘텐츠진흥원, ‘2026년 경기바다 함께해(海)’ 우수기관 선정… 경기도지사 표창",
+"source": "뉴스파노라마",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qaVhQUUJ3ZzVkb1ppZDI4Si1KV09YMlFPOEpIZmoyV3ZMOG5vM2tUclZwYk5ZN2JWTVpZa0Ztb0pzaXdZdGQzUDhBV3A1N1V6eTlkMHlrZWNBVTRmZmJmQmIxR2lQUVViWW9FaWpVdw?oc=5",
+"date": "2026-12-30",
+"time": "07:04",
+"first_seen": "2026-12-30",
+"units": [
+"a-gcon"
+],
+"tags": []
+},
+{
+"title": "한준호에 가짜뉴스 대응 맡긴 李…국정과제 반발엔 “도움 필요한 때”",
+"source": "서울경제",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TemhvX0NPOERmVFlOdUF0MC1nYmhSZW1RdlA1UmZQc0diUnhjMTB3RFdmWmdWWVc2TVM5eGUtZ1p2Uk9TZC03QzJSQWVUczBxbHfSAVNBVV95cUxNejRndVdyWVBYdXJCUkw3T2FZLVZERGZjZjNWLXV3aGdVVk50bU1ZSjlZdHFhNW5JSzFoeTR3blh5WGtsUDFPOGlhZkdLR1B4Z1A5SQ?oc=5",
+"date": "2026-12-30",
+"time": "07:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "AI로 만든 이모티콘도 저작권 보호받을까…카카오, 창작자 교육 나서",
+"source": "채널제주",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZDc2eGQxM2pkWWotY19RMFN6TFV6NFZaVmE3RGVlQ1JQS1hLZ2hzS1EwaDNKcU5jNDIzWDhZLXc0LWpXbE13OFA4NEVRcFFtSVBkTlU5NmVfSlBWNnVlWXQ0OElGV0dRUkNlUUw2RQ?oc=5",
+"date": "2026-12-30",
+"time": "06:40",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "경기필하모닉 예술감독에 홍석원",
+"source": "세계일보",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMM0R5ODdncmszY2xRUWJlVkFYZlBxRUFGcjMtTElhVUpTRGFILWc4YktnWlJoWVpWSWo3SHA5YnRWakItX05FcVNvc3BWb3dVR0VSS2ZCQ1PSAVdBVV95cUxOZEtxUV9jbWFXWndVc3VkRlhIc0xHSzV1cVdkYkFuLTc5YU5ab0pHOE5ycFZZaGEwOHNWbW5NRmwxMXJHRHNFcnkxWjcyRXRackRJRFVWeVk?oc=5",
+"date": "2026-12-30",
+"time": "06:00",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
+],
+"tags": []
+},
+{
+"title": "문화누리카드 15만원 소멸 막으려면… 31일 마감 전 잔액 확인과 사용처",
+"source": "https://www.diarypoint.com/",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tNC1yQko3TDVzZElEaGY4Y1JpQTlVdmZNZkhjOWJNa1RTS1pYTUhvbWo5aXJYMVFJSTJ5ZUgzdXllWkx6NDVuaU1EOV9FVUpOUHVJejFIZGFRUVpoZ0J6TDNxVnVZT1V6TDg0?oc=5",
+"date": "2026-12-30",
+"time": "05:37",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "김포시체육회, ‘2026 김포시 체육인의 밤’ 개최",
+"source": "김포신문",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CTnRYaTA3aFZLWklKLWtsWFR3WjZlY00tbnJtS2o5dVJkN3c0NERyRlQ4Y3BiZ3hjXzVac09EdWhHSVZoSUNNVC1IMXU2TmpUcHhiU1dpcHZjWUVmajRBSEM5OTJVaTDSAWtBVV95cUxPb3R6VkNKbWhld2hRR3pnSkk0YUREZEZDY2gzT0piVzR1UWJmUmNZRGF5Mm1uM3VHOW1KLWdpd1ZJNkVYY1ljcURUN1QwbVF2TjRqRVh0T1QzbjdNV0otOHpGWG16ZEhBMHlnZw?oc=5",
+"date": "2026-12-30",
+"time": "05:30",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 전국장애인체전 6연패 주역 등 61명 표창",
+"source": "더리포트",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yNkxMbHNYQ2FhQTdHTzdkNU5ONk95ZVFlQmNodzYxY1N5YjA0emZ3Zm5YNXRmLXB2RkRvNUI1X2xlT0Vhd0JkaGlLbFVCZXpBV1RER3NFU19DSnpZcGZuY1EzSHMwLWVsX1EzblhB?oc=5",
+"date": "2026-12-30",
+"time": "04:59",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "인천시, 제3차 지역문화진흥 시행계획 심의 착수",
+"source": "경기도민일보 미디어",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IN3ptekExeW04UUxxTDE0RnBZREJpWDVCNXdjOS1BbGdkeVVCREI2WHFjZFNZV0NrNkR0YnRJVDBVMzkzYzF5ZkcxbEVNeXQ1eXVtYnhPLXdaUVpqWDhEWlJ2M2N5NUdoZnc?oc=5",
+"date": "2026-12-30",
+"time": "03:35",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "서울시, 국가유산청에 \"개발 규제 안 풀면 한양도성 세계유산 철회\"",
+"source": "조선일보",
+"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcGNiMGNiaUwzN2V5M2pLVDJITE0wVVhZbkZCTVU5WGJocEl6RVJXcHd5T3phQjlVRDhfVWNtWUtJdHl1NzRMNGJUdENVcjdMajRFMFNlSXNidENJODRXSFlQcFRWZGNjX0lyZ1d5di1SYmYwYUVhXzJqSm9qeHhHOHRpQmM5S1prMEpjYjZnazY?oc=5",
+"date": "2026-12-30",
+"time": "00:45",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "산재 처리기간 국정과제 목표는 왜 120일인가[기고/박승흡]",
+"source": "동아일보",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mYjI2Q1BmSjY4R0lmaHhHbkVuR2Z1RjlKc3k5R0RySlg4dThfUFd3WlljSmhSS0psLUh1VXpPSnFkUGo4N0QwTlhWNmJ2QnBFX1dVYUFxb3dXSnhZUWgwZjh6U3lmSkpnQjVCNklJdlZNYXkyaFHSAWZBVV95cUxNQUlSeEpLbFVOd0hrWVhBOHdlemNUbFV6TlZRYjhjWnhxSXJ5cHVKODhPUjVibGQycWxwckNQaXlTenlGdmYyVnVxczJhY29Dc1VYYXdEMk5KU2xreFRpTmVmZWZvbmc?oc=5",
+"date": "2026-12-30",
+"time": "00:30",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "이대한·경기의회, 무보수·열정페이 말도 안 돼 경기도 예술인 권리증진·예술활동증명 개선 토론회 개최",
+"source": "오토투데이",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnQlo1ZU90NGVfWjlrZ3N0VnExekgzdThvaU4yaF9mWnFQUThMVmpDMy1vU29CT1FzZjRfYmdlSHl5clZ1Q0F4ZUM1ektwdlY5Q0JUSUFZNE1CMjJNTTBHWUZMRlNDX2h6VjcyWXhQVQ?oc=5",
+"date": "2026-12-30",
+"time": "00:02",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "[문화도시 첨병-울산문화예술인]\"장애예술인 재능 펼칠 전문 창작공간 필요\"",
+"source": "경상일보",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15NFNRUFRRVWZFbHA4Z3FHZEhWVkZGajJ4UzdON0cxYzZhSmp6TmdkSWhJLWtCNUZVRUdJWEt2VDYyUGNaaEdaNHhjLUhDVk9IcU1YVlZGN2dJQUNFemRiRThhbC02Nzg2ZU9MWA?oc=5",
+"date": "2026-12-30",
+"time": "00:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "李, \"내년 핵심 국정 과제 중 하나는 국토 균형발전\"",
+"source": "아시아뉴스통신",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MU2F1bjZtMVNGYjhyYnQ0MDVUVE5Wb1JqWVRVb3h6MWVKRUFRcVVySDU1UXdCR3dYUmVrV19BX2JFbnlncGlWYmM4STlKS2VqOFhGeE9MVkwwcFB5ZnlxWk1zZ2x0alo4eXZ0X3E1eW1fWDVt?oc=5",
+"date": "2026-12-30",
+"time": "00:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "한양 수도성곽 세계유산 등재…서울시 “주민 권익이 먼저”",
+"source": "시정일보",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tT1EydkdqdldJSE1WS3d2eTNvYjJnMHZHb1NfNDBLSFJDa3VxajlraWt0MGNsakQydFhWV2RZY3RMdzBNblVjVzF1a2xnQ3hjaEROeloydTlWamZBNm1QYUZlZFowTldNWGFZ?oc=5",
+"date": "2026-12-30",
+"time": "00:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "충청남도장애인체육회, 장애인생활체육 성과평가 2년 연속 전국 1위",
+"source": "한국장애인신문",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kVGJaelpsX1NoSlJDNVNtUksxeGJtZFpXQnRqYlhFbFRJNUJEM0VTenRQZ3gzWjYyVkE4dkpfbUN4VXhGX1JRVFpDYVl4a3MtdEZrcmQ2YlRINlAzYlpBeXdqVWNkZU5nQkVqYWswdk5Gd0lWM1HSAXhBVV95cUxQMU44QkRUY3hVYnQzekI0dEg5NnZaREVrT1Q3aDFvbmF2ODNaeDlJZ1czTE1qQm1BeHVhRjJCSElWV0tpX3J0elRrUzd2RERUZnJISUI1UEV1OGc3bDA3ZkFLVXRfMTdqeDYxTVpPRVJ6dzhCRXNxNFM?oc=5",
+"date": "2026-12-29",
+"time": "23:56",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "[포토] 선준민 조직위원장, 제30회 춘사국제영화제 이끄는 힘찬 발걸음",
+"source": "CBC뉴스",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01Y2V5UDFOY2N1R3FnSEk2dGRlaTE2RVJDQmdwaC0yV3NWbGNhWkhSMGpTOTNWRU1OM0F5RXRJSjl0aFlFZ21scDFPMVM0Y05CR2VnbUs0ZlFrVF80U2FwTU93NV9QUmM5?oc=5",
+"date": "2026-12-29",
+"time": "23:12",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "포항시체육회, '2026 포항체육인의 밤' 성료… 김병오 체육대상 수상·우수선수 86명에게 장학금 수여",
+"source": "폴리뉴스 Polinews",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ibTVIZXphS0pZT2toT1ZoY1RqRmlyd1N3ZUNOY3J1UVNCbk9mLUFQWnJZVVQ5b3cwTHVWWWpKTUg0UjZWV2FFaVJjaURMcXZLbzUtRFZiWEpNSmsyaXhOSUJnbzRjaTNNb3hYbWFR?oc=5",
+"date": "2026-12-29",
+"time": "23:06",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "안산시·한양대 ERICA, 청년 아이디어로 상호문화도시 알린다",
+"source": "뉴스타운",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aVV9RNV9JTnhGRS1ZSVk4dWVhU09hdllDbGJpLU9DR0lKRXhDTUhCOExmMlpweUVaX0NoZE1DMkpPNzltQjBMeXJqSndYelM5UHlvYUxzWURINFV3QV9EWGRCTjlUMy1QT2xuTUN3?oc=5",
+"date": "2026-12-29",
+"time": "22:51",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "빙그레, 제48차 유네스코 세계유산위원회 국가유산청장 표창 수상",
+"source": "이슈투데이",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FY1ltaWRzMHVRTXFaN3NMM25JQWs5b0NHTUUza1luRFEtcWx5TTRRX2ZHaXVIX3BSdjQ0OHhLSTRlVUM4dkRMejl4cjlZMWstNlpmWUEwR19tQmNBa1k0UVRocEkzQQ?oc=5",
+"date": "2026-12-29",
+"time": "22:40",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "스포츠윤리센터 지역별 사무소 열어 신속하게 대응한다",
+"source": "서울Pn",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tcjloVTVOWkQ0SXRYR3ZEWkV4TU1pdU1aV0lfbE5uWHZiU1hYdzNFOXQtQktuaFhIMGZkRVA1NTFEXzVtX29NWmpfRnVPVmYyeE1PTjlHTzZ3WGwzYmZTSmZ0SEJuMThWaVE0X3pDRXFqUERSaERIY2RmQQ?oc=5",
+"date": "2026-12-29",
+"time": "22:27",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "문화체육관광부 제6클러스터는 2026년 목표 달성을 위한 모범 사례 사업을 요약 발표했습니다.",
+"source": "Vietnam.vn",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX2FoWFFhMEcwLU5WV281OEp1azdLY2ZaaWY0bGY0dTY2blVkUkwyVDNNY0tZdWxNbFY5THRDVjBtcDBYMjZBbnQ5dHdPNXJiWHozd3NZRGhLd0dSVG1JS2ttZmF1blFGd2lOSGV5enNsN3NocjRIeS1WMVBnZ1pwa3FvZlFaTnNsdWtUNWRVT2twUTVrSmpKWXVXbVJQYVZWR1pEXzlSVzhoZGlh?oc=5",
+"date": "2026-12-29",
+"time": "22:20",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "2025년 스포츠윤리센터 인권보호관(위촉직) 모집 공고",
+"source": "서울Pn",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGJaNlhhUmZLYUFhcm5xODBsdkl6X2xZY1hva2xOOFZkdlNfOERjUVc1OGE3M1VNZ0lYdlRDODdsTldYc1FaVGJCNnV0V2w3NG5BZlZkMzZSSDRmcDBfX1JWNnhGT2o1emlSTTJnN29HSkE4ZU1nZzd3WFhvclY5SHkzZXk?oc=5",
+"date": "2026-12-29",
+"time": "22:17",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "[2026 울산체육 결산] 생활체육 저변 확대… AG 메달 8개 획득 '호성적'",
+"source": "울산제일일보",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtRU9RUmRtNk9GcHh3dHVyd0dJUEZONXN5ZWJkQThaYnVRUWlzalc1d2FRUDdnRXFEQVphMHdHSXdMWjhOc1lpdkZCUTdYdVY1elR2cUhSRWxwNTQ4MnNUeFA5Vld5UQ?oc=5",
+"date": "2026-12-29",
+"time": "21:56",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "파주시 적성면, 체육회·새마을부녀회 경로당에 사랑 나눔 실천 > 뉴스",
+"source": "더코리아",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FcVJCNVU5TkozUUJuUW1QR0FsQjMwOVBrWThRRnk5VVVZMElEU0gxQ2dnNVZya3Z2cVo3OFN2NGRvcWkyVFhHd0NwVQ?oc=5",
+"date": "2026-12-29",
+"time": "21:49",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 전국장애인체전 6연패 성과 공유…장애인체육 발전 유공자 61명 표창",
+"source": "월드장애인사랑뉴스",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WdGxMRlducXRHM0ZiZ011Q0VsVzZNVDQyaHZyYzZfanl1bU9PbDZYWWxKRm5sTkdYcHhnaTVRNzBUbVJyMjU2eXA2QzdXYTlKbGFDdU8wOVpHNUc0YlVOMmplcl81QWQ5ZG5wYmpWRQ?oc=5",
+"date": "2026-12-29",
+"time": "21:38",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "BNK부산은행, 유네스코 세계유산위원회 개최 유공 ‘국가유산청장 표창’ 수상",
+"source": "인디포커스",
+"url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1QbHNGVDlWYlF4RmZYWEJQdjl3Rkd3ck5senBkRUFqWU5Sc09UZ3ZKbk5YenlyNHExRUNDR3FYX0hEdEU?oc=5",
+"date": "2026-12-29",
+"time": "21:36",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "[광양시] 김철호 전승교육사, 무형유산 ‘궁시장’ 보유자 인정 예고 > 뉴스",
+"source": "더코리아",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QRk0xQWxDTnNpcTlRNFhteHZCalZLZlhHWkhyckNKMDFnNHZ4eDNuczByMm5hNG91SUtQSUVmblFFcWFNUjJuUnlJbw?oc=5",
+"date": "2026-12-29",
+"time": "21:35",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "광양 용지 큰줄다리기, 전남광주통합특별시 무형유산 지정 > 뉴스",
+"source": "더코리아",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vN284ckR2OFhITjdvbWcxWkJvOUtHS0M2UUI4emJqRmI2SUptU0J5V09seERZRzZYYWpIdlhZQl9ObzZwZ2hyYWtHYw?oc=5",
+"date": "2026-12-29",
+"time": "21:34",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "인천시, 문화정책 밑그림 ‘제3차 지역문화진흥 시행계획’ 심의 착수",
+"source": "베타뉴스",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LdVdaSURldTRWLVUxcnhCQkRZU3E3cklCMlZHc0tYTnNnSUY5WUNBRHdzcjE3M1VjMlFhVXpocWF4YzA5amNCRHllTEFMRTVqVWhEME13RUlkRmFfR1N1VXU0RGg?oc=5",
+"date": "2026-12-29",
+"time": "20:17",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "[문화&공연] 실학박물관, 특별전 '전의이씨' 온라인 전시 공개",
+"source": "OBS경인TV",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ucF83bzhaS1QzUFliSkpFOFl3eDFoT0ZPblBiWWJMangyTTdQM1VnREMxZ1AtOG1qOWtDRU1KWEYwN3dmVEtmakFhM3pzYl9ET1NURmtJemZiUVhlMVhCYmYzeW9ub1R1QTRNazdn?oc=5",
+"date": "2026-12-29",
+"time": "20:16",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "[문화&공연] 경기아트센터, '신아위: 오더 인 카오스' 앙코르 공연",
+"source": "OBS경인TV",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IV2U4T0Ryd0tMTFZHNEc2NG9lWlcxS2xnRV9fZkhKaGVZb3NVLWUwc0pzbTZvanljQlExeW0wZEVoczhoVUh1Y3lQT3hvYnZSVjVONTN2cUVnaGVOaE1UU2RWMVRFWHRkTl9SOFhB?oc=5",
+"date": "2026-12-29",
+"time": "20:16",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
+],
+"tags": []
+},
+{
+"title": "[발표] 서울시, '한양의 수도성곽' 세계유산 등재 제도개선 미비 시 철회 검토",
+"source": "디스커버리뉴스(DISCOVERYNEWS)",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HY2JtX3hfTE1QZXNuS1RZS29Wd21OMVl3ZTNPUnlsbVJ5TkgybEZqWF9yTGdVREVRVWprTEtCd19KRm45ZmNzb1dyaUdWTlNzVjBFaC1pOVF5MVNRcGpqb0hwMFltZU5LbHBoZEtadThGQQ?oc=5",
+"date": "2026-12-29",
+"time": "19:56",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage",
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "전국 정상 6년째 지킨 숨은 주역들…경기도장애인체육회, 유공자 61명에 표창",
+"source": "경기타임스 e",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ySlloX2wxa1FqeTJDRDZYeUQyNWdlcm16QXZHZm5PMXlwQVljNDR5dmJkQk5nb0xHTkg3NkN5M2paeTIxempyWU9tVjNFVEJyVVJzWFU4T1dTVF93RVBjaGhWVnUzenpMXy1NQg?oc=5",
+"date": "2026-12-29",
+"time": "19:48",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "한양도성 세계유산 등재 '정면충돌'…서울시, 국가유산청에 철회 경고",
+"source": "재외동포신문",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1WG5KMkJ6Vmh1RThRbzFhY2RFdHF4dnNJS0VsYTU0NzlScmVES3V1bEtvM1F5Xy05aGFVSk5FaWNmNHlLTzd4M3NrSEJqYzFvSmhuYWRPeVFmb25jeGY0OTlWYTFGY1NHX1ZETg?oc=5",
+"date": "2026-12-29",
+"time": "19:45",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "경기도장애인체육회, 2026년 경기도 장애인체육 유공 시상식 개최",
+"source": "매일일보",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vbDhjWHFGM3JuT2kxZlBieG9taTJIcWNfd1V2dGp3alpvSzVpaFhIYkJwRUEzVk5rMmY1ckdBQlVWRzJOQ1lzRlU1N0RkXzdleTlFX1hyMDFTdUdwT1NtU1hSYUQ?oc=5",
+"date": "2026-12-29",
+"time": "19:44",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 장애인체육 발전 이끈 61명 표창…전국체전 6연패",
+"source": "데일리엔뉴스",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HRmg3ck5ramNzOE9yV1l1Zm1BVVVvYVRpVnFLbW82OV9vZUZBbVVvWjFBMjEybG14NFg0TXB4TkZva1NNTVUxR2lOanRlTWJPOGxPdmlxYXdvdw?oc=5",
+"date": "2026-12-29",
+"time": "19:33",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "[포토] 춘사국제영화제 찾은 여우들, 다섯 멤버 한자리",
+"source": "로이슈",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zekQtNU5WVUJybHJWM3ZsWWkzN2NIS3NLak5TV0VMd2NCWEFzMXNfOF9aSVNkaFhZUVA0YjAyWUdqSGJ6TjFlYzV0ei1MdmZxM2x0Q2kzTkVBdGJSTnRjaUVCbEVNM05SY21id3R3MUVJVDcySlRyTmVB?oc=5",
+"date": "2026-12-29",
+"time": "19:11",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 2026년 장애인체육 유공 시상식 개최… 전국장애인체전 6연패 기념",
+"source": "중앙뉴스타임스",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zYUlfNUNzRGN1RjVrOXUtY19Vd0dnRi1MSjliOEtLRFczS2cwTU9vRFc4c0xEM2Vnd2xhSEJuMi1lOFVqX0xWYm5ad0ZoY3pkaXd6dm5OV05nQXp6NHBTaWdldFI?oc=5",
+"date": "2026-12-29",
+"time": "18:50",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 유공 시상식...전국장애인체전 6연패 등 성과 공유",
+"source": "뉴스핌",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qbmllMVNQc2tweklQeVJkLVk3LXlFbTdqQnR1aUpoQlRBeE1ydWdlcnlQN2tlb3BBRjdwMlkySWdSVUg0c095X1dKdkltdFNvdm0yYWR2dDN5TVhW?oc=5",
+"date": "2026-12-29",
+"time": "18:47",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "외국인 관광객 발길에 경기도 골목상권 활기 … 행궁동·헤이리 주목",
+"source": "부천포커스",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVaGowNXdjdy1tc281UmtmMnVwUkxsQ0xYSWlFOENDRExEWjZ0WjdxQ1JXZU9aclViUXd2TWZxSU5GU21kb2pjTVJEWjZfNzFfZVVfa1VlVzZwMEU1U3hvZFBaVV9WVWVnc0E?oc=5",
+"date": "2026-12-29",
+"time": "18:46",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour"
+],
+"tags": []
+},
+{
+"title": "국가유산청 \"세계유산 제도 개선 추진 중…내년 초 입법 절차\"",
+"source": "연합뉴스",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hUG5VTHlDZmk0eWtTd0xWT1hjbC1LR0xDLUVIRTRYb19OVWFCNU1QazItUnhqb3dEN1lJeEp4TkNVS1BwZWFvZWlJTjhkSU9hUW9xTUNaT2JPRXPSAWBBVV95cUxONXp4dG9NVUxRTVgzRmdfUWJFYkNNMERiUVpWeFI3X0hBUHhRX3NCX2gxWEE1Q3E2cDJ4bHY3OXpnM1daT3ZXc05tQ25FQ2I0TXAzam05MlYtVjlXX0RlaDI?oc=5",
+"date": "2026-12-29",
+"time": "18:42",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 개최 지원 공로로 국가유산청장 표창",
+"source": "뉴스인사이드",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pSmUtNHU4WFpidVo4aVBWb1oyNzBNYVNfQnhiWmVqNmNFQ3pMYk5vZnN1ekJjazF5dVFKbGQ2UVozcmlrQU43ZW5Sc0FBWnFfS0U2a2ZqTmh3VFRwUTE2WlhGYzJ2YjFOcU1Za29B?oc=5",
+"date": "2026-12-29",
+"time": "18:25",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "스포츠·공연 복합형 돔구장 후보지 선정 막바지 경쟁…문체부, 31일 선정 발표",
+"source": "스포츠동아",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11aDlEeEZsS2tZQy12NDRsMWl4RnRkaUZaSHNxak1WX0N5Vno4QnVmdTFRendheXNmMnVrLUNoeXFmMlFnZUVZYXJwVFFSdjduNVJoZ2FKTmJnazhTTXNrSm1ibmNqLUhrSFhTeVpxLTIzdw?oc=5",
+"date": "2026-12-29",
+"time": "18:22",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "부산, 국정과제 이행 최우수 지방정부 선정…생산성 1위는 보성",
+"source": "아주경제",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GVzdWbTJRS0FzTHNxZ3c0NjNJa1drUUlNbEFxa0Z0NWFhUDJwUDNaakRfdDY5cm5TazRtdFYxNVlSa3AxNUx0THV0UUJoZ09XUzlaemdRMTFldw?oc=5",
+"date": "2026-12-29",
+"time": "18:14",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "서울시, 제도 개선 없으면 한양도성 세계유산 철회 검토",
+"source": "대한경제",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90U0NfOURWOFVDX29lY01kbk9VUUxjZjZDb1pNOWFIME5TRlpwTUtjTzBsR05VbXdtV2p5aHhmWTRBTGtzUTQ3ZWJmUFJUWGJXREw2S3QtazVOMDVtZVFiOHBSWlFCNmRZMU9VbzV2ZTFrUDVN?oc=5",
+"date": "2026-12-29",
+"time": "18:10",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "경남체육회, 내년 예산 267억원 편성",
+"source": "경남신문",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xZjJvWTJhZHMzNDVzQkN4ektya0hzeFRhLUo2THBOdkVVZnFvUlM0eWhIYXRqb0lvZHpRZlQweWNtUV8xN1N5LTR4Nko0YWJMSnZMQjV3VUFLOUY0SXZvM0EwTHFtdmNyamdR?oc=5",
+"date": "2026-12-29",
+"time": "18:02",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": [
+"예산"
+]
+},
+{
+"title": "경기도장애인체육회, 2026년 유공자 시상식 개최...주형철 도 경제부지사 “선수단·생활체육 지원에 힘쓸 것”",
+"source": "중부일보",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iSzE5U1RsNE9TXzUzMGZtWXRwNUkwNS1TWU95OFZSTXk1eHlfMFZiNzIwRDlEbHhnV1lmc2lLWWJkQzNzTXl5Qjc4T2E5SzBjb25QcHU3V1Z3b1BKenJXcGUzdllsS282QUN0RnRoNA?oc=5",
+"date": "2026-12-29",
+"time": "17:51",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "주민 96.9% \"등재 반대\"···서울시, 한양의 수도성곽 세계유산 철회 카드",
+"source": "더리포트",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MWlk0R1N0cXBSZ3k5VmRFbGVxdzJmWDkzM3FlcTZSZEV0MkN1cGtvMmxtTjcwZDVHRFh3MDEydFV5d2lQYTZmQUpaaFpSUHo5cDdGYjN1N2FreEZkQmRrS0Y3UzJ6UnNMTVhTM253?oc=5",
+"date": "2026-12-29",
+"time": "17:50",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage",
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 지원 공로…국가유산청장 표창",
+"source": "안티에이징뉴스",
+"url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kSGtPNnlUNFN1RjUya3M4cWh6ZTVmRTdSYnh5bHdOcDZ5cV9hYUJnaWZucTk4dkxKTnp3WTlxTzdHdHV1cWlTa3g2Vm1wM1EtVDZJZEllM18?oc=5",
+"date": "2026-12-29",
+"time": "17:45",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기도장애인체육회, 2026 장애인체육 유공 시상식 개최…체육 발전 주역 격려",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZUEpIYkJCWm8xa2xUSm4wYUJBT1NWLTlad2JiYU5maU1RSGZ5Y3hfRU9WWmJpTnVRVXkxS3Y5aVRDbExOa1lNWTd5Z19XeldNaGUtVmFzbVd5WWk1N1FOcHhn?oc=5",
+"date": "2026-12-29",
+"time": "17:44",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "인천시, 2030년 문화도시 청사진 마련…50개 세부과제 추진",
+"source": "애드뉴스인천",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqWEp1SzQwNm15MHNrTnJUNjNwcVR4RkhxRVBlcXNSa3dKN0FOV0lRZ29sWWdsVC1IRi13TmxuSUZZT2t1aThJYm03c0o1X3U5bjZZZ1dNS1owbHRpTFJ2YUZhTnJSMHRoUzVr?oc=5",
+"date": "2026-12-29",
+"time": "17:44",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "‘전국체전 6연패’ 경기도장애인체육회, ‘2026년 경기도 장애인체육 유공 시상식’ 성료",
+"source": "경기일보",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VaDJvbkhfSHJzdkFrS3BpazJxeGRjTkNGanhaNnVac251ek1Zb2ZyYmZzRHVhaGQtaEQ1LXVWVC1ncEFrUnJBRllJWVBGY3Z5Q183dk4yU2hFZjg?oc=5",
+"date": "2026-12-29",
+"time": "17:41",
+"first_seen": "2026-12-30",
+"units": [
+"a-psg"
+],
+"tags": []
+},
+{
+"title": "광양시, 김철호 전승교육사 전남광주통합특별시 무형유산 보유자 인정 예고 대상자 선정",
+"source": "뉴스미터",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSNWVZMVZVcWU5OEEybWtIZ0ZrYi1kY1RGRkxIZGpOVE9DX1NwN3pRejRFS1FWdkhpa0dCNzJRTFVNcGRKdFlFbFc0RldYNl8x?oc=5",
+"date": "2026-12-29",
+"time": "17:32",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "중소기업 게임 제작비 10% 세액공제⋯영상·웹툰 기업 지원도 확대 [2027 새해부터 달라지는 세법]",
+"source": "조세일보",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3NGlqejJXOWZZNGRrMXVMQ295TmotWHNUSUd5dEpXTU55TkdPQVlpS0xHa3JKVE13TWNoQklCdUdiVGR5eGlLQkhLX2lLTHN4MHlab09TYXFCX0ZRT09Ld21WcUk5SnZsN2c?oc=5",
+"date": "2026-12-29",
+"time": "17:30",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "카카오, 이모티콘 창작자 저작권 교육…생성형 AI 쟁점도 다룬다",
+"source": "중앙이코노미뉴스",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNnd3MWVUZFpOTHdHRFNJRkxrMEpxTk93Vm5SQjFINkk3UkRNUVcybEtVdGgzc1lLUC04NmUxNnQza2RJbHZ3b3h0YzY3X0lQYWU5QnJyQmQ0M3A3Qm8ycEdqS1hLa3RpR2p0cDlFMkJmdw?oc=5",
+"date": "2026-12-29",
+"time": "17:30",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "5년 만에 출범한 ‘인천시 문화협력위원회’… 제3차 지역문화진흥 시행계획 첫 심의",
+"source": "경인일보",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43S050ZWVuN3c1RV8tQnNleVpwSDhrbHQ5aU5NZVN4bllvN2JnYllyTC1zekZsa21zaFdYdG5Tb2JTOVNiZHhBUjVrVE5jS2hLSnc?oc=5",
+"date": "2026-12-29",
+"time": "17:26",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "‘진도 엿타령’ 전남광주 무형유산 등재...조오환 선생 “예능보유자” 인정",
+"source": "전남타임스",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rREloSURyWW9aS1lfSFdmQzZLN3JGQmlPODdkUzZpQnZnNlc2c2xBSXdzMEtQZ3lzZGFFdnZWSDc1cF9uQlNpVDVNMmZKdmV5a291Vkt4bUtLVGJKQk45MUozMjByaVk?oc=5",
+"date": "2026-12-29",
+"time": "17:23",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "57년 된 가산동 공장에 ‘마리오 게임뮤지엄’ 들어선다…게임·웹툰 체험 공간 조성",
+"source": "ER 이코노믹리뷰",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xTnBGUS1IQmVJQVZYVTh5NkEzQzlRRnpOUXY5WHpxMGxqcGtZOGUzNWhqSEpSV3NqQXZrb0lUM05LUjJUYTUwWm1VR0M4LUJtNmVwZUpqUUR3U3VoeW9RZE4tUE9DeEdQT1pWYw?oc=5",
+"date": "2026-12-29",
+"time": "17:21",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "경기민예총, 문화예산 삭감 비판…내년 첫 추경 복원 촉구",
+"source": "용인일보",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Ry1CS1pUOGI5YWlLdmc5MUxGdUxRaGZrS25ZWXRVTjV3UWRBZE9wM0ZSYUhMcEhHZndMUUdTQmtEUDF4dy1iUHZBSWpyN1RSLVIzSVgzdC1xQkNEbzYzdFNIM1ZROFYyR094eXBKQVQ?oc=5",
+"date": "2026-12-29",
+"time": "17:19",
+"first_seen": "2026-12-30",
+"units": [
+"guk"
+],
+"tags": [
+"의회",
+"쟁점",
+"예산"
+]
+},
+{
+"title": "화성특례시의원 31명 전원, 2027 전국체전 운영위 합류",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51Y0o4UkFLYVFBNWZzZUFtVXZMQjhHQUw3RUN4OEJQQ1JJbVVZbjBkRkIzSlFwb0dWZExuZnY1VWdHY0lEX28zVGJJZzBpSHk0Z3BMTjBieEZSMkR0eVlLQzJR?oc=5",
+"date": "2026-12-29",
+"time": "17:19",
+"first_seen": "2026-12-30",
+"units": [
+"d-games"
+],
+"tags": [
+"의회"
+]
+},
+{
+"title": "계약액 따로, 집행액 따로…부안군문화재단 회계 신뢰성 흔들",
+"source": "전북타임즈",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjRlZubFN1ZUdxYVliVFJSS0FpTUNIZ00zZlpQSTB3eGZaOWR1dDB2bW9IcEFiZGo4TE9VcWxxWlA2QTY3RXFHS1pOZ19ibklyUnBNcHRNUDlVZ3NqdVMtazRvWDFaQQ?oc=5",
+"date": "2026-12-29",
+"time": "17:18",
+"first_seen": "2026-12-30",
+"units": [
+"f-local"
+],
+"tags": []
+},
+{
+"title": "빙그레, 세계유산위원회 성공 개최 기여로 국가유산청장 표창",
+"source": "서울타임즈뉴스",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14VC0xZ2RTVDBMS0htYzZDSW15RFljdE9UMkQ3ekYwdzk2dVgwdlBQcFJqc1FRVDJwcDVTRS0yaTctOG4tdkx3MWhTeW1sUnQ1OTY2U3JnWnIyemFGSms1VldwMVp2VkU4YV80?oc=5",
+"date": "2026-12-29",
+"time": "17:15",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "이 대통령 “새해 핵심 국정과제는 균형발전”…울산 후속 유치전 촉각",
+"source": "울산매일 - 울산최초, 최고의 조간신문",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TVTBiZ3NWSl9FTXRPTGUwbHpqaUZGcEM4VkI2OEJwTG1JZXJjdUNXR09qTFhNOV9pZEZRU2REclpEV25OaG5VWnFXVE15WjBUMjI5MXdSTk4wVjBKNmU2eHVwVUpFSkVaWXfSAW5BVV95cUxQUkljR0JoMWNZeVZJZl9yUjBidjB0ZWlSUzJ1N3Q1XzdwUjRLaERVWENCV2xLbTJtbFNZRTdFU0VTSnJjS05RV2RwXzFPTTBBcTc2MlI5MnJfS095eU5yTnZEZ25uR09hVjNnLXhEdw?oc=5",
+"date": "2026-12-29",
+"time": "17:14",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 지원 공로로 국가유산청장 표창",
+"source": "Korea IT Times",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvUXJGeU54cFRoRTh5MFdITEZTVWxOT21ySUd4a21xeUNNNld6SzNua3N1dldGMElWbUZITEE5Snlmdk1rTnVZcGRuQ3c5dDI4UUZNYzdkaXhQUURoU1hROWJlWUE0N2lCWm5UR2pBX2Y?oc=5",
+"date": "2026-12-29",
+"time": "17:14",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "화성특례시, 2027 전국체전 카운트다운 돌입…400명 규모 운영위 출범",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wSjRMTWJidUpMOHd3Y2pLUS1JNkdNM3ZrNTVJR3hRSmRHbzRyRUpKQVd2YnpIbS1jc1RnTmlDN0hJWWlzeWNpQ0JpWmkxbXpvMzB0SWdXM2hWdWVfTU40bWt3?oc=5",
+"date": "2026-12-29",
+"time": "17:11",
+"first_seen": "2026-12-30",
+"units": [
+"d-games"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위 지원으로 국가유산청장 표창",
+"source": "증권경제신문",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zQVd3QXQ3LWNvazRCNjBpQmtDY2lHUWJHVTJaWjlaRDhDQnhzVUtia1NVcVQxelUwVmtYb1JfSUpNekJSMHdubzdmUXAwMTJhWFA3UHF4UVFjWktteUliV084dkd6T2NjRW9mN01VMGhwZ9IBdkFVX3lxTE5ZMjh1T1ZTVmE4b0NQRmtWWXc3c05ZVGNfdzFRNzdqTkQ4RE13WFhCSXJEZkJTQUVkM1JyZE5LWXlJdDRkZlVCVnhNM2JVNVg4RTlsX0hjWmtiS3pWQ3lVenpMVlNpODhLZUwzbnFMX2pSN04tVWc?oc=5",
+"date": "2026-12-29",
+"time": "17:09",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "[문화도시 부천의 현주소 ①] 문화도시 30년..대중공연 무대는 좁다",
+"source": "일간경기",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbXRNUVg5eGFNLXZrU1VONzZCX0F3a3p6Znc1eFZYNGtQRnVvaWl2cDQxMThiT1R4cTB4YU9lOTZWcnlWaV9hbmVza3NhWHpVNGVEZVJRamlxTkVfN0d2VE9qQnZGbFpy?oc=5",
+"date": "2026-12-29",
+"time": "17:07",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "'한양의 수도성곽', 유산보존과 주민 권익 보호를 위한 세계유산 제도개선을 추진하고 있습니다.",
+"source": "대한민국 정책브리핑",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52V3F3LVlRal9lQ0JFNUV1c0ZmWGdia1dZclJZeExvam9fUHNxSXROVTJzTHNhLVZxUXo4M3EweWtiNXpZTzJUMm50bmd1c0Z1YWtQbkpOU0NMOURVVmk3bG5UWWxVZ3I0NGc2QzF0TQ?oc=5",
+"date": "2026-12-29",
+"time": "17:02",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": []
+},
+{
+"title": "인천시, 문화협력위원회 위원 15명 위촉하고 제3차 지역문화진흥 시행계획 심의",
+"source": "뉴스미터",
+"url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iSktOakhIRHZjdGxHYVJrczJHU3VMNnhUbE16UThCMnRzS1h1ZkJzTUV4R3VBYWRIcVZVNmc2U3FjNFpaWm03RnZ2UEp1MkZq?oc=5",
+"date": "2026-12-29",
+"time": "17:01",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 개최 지원 공로…국가유산청장 표창",
+"source": "스마트경제",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFWFItZVlfbzBKVzZWa1JUbTJqTW85cFd1WTRsbTNPQVMtdlY1dERFRjNKUXpGWXhrd3JDRFZaeVB4R3I4UG1taERKUDdJcnJIUUlDOUVyODd6NmpYTWlyNThITDlJRkdSazhLaFhiU0w?oc=5",
+"date": "2026-12-29",
+"time": "17:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "국가유산청, 한양의 수도성곽 세계유산 제도 개선 추진",
+"source": "한국주택경제신문",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xaC1kZFczS1dqRGQycHBoNGg2NldVa2lkc0NoNUlzWi01WlpITzRtNWdBWjZBcVJqTXRnblE1N19aSTVzUXp4MG5DdjBWWm9iaUxWc1FYNFMzVnRUTkFZaGllV1Vuazdl?oc=5",
+"date": "2026-12-29",
+"time": "16:54",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage",
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "대한파크골프협회, 학교체육 연계해 유소년 저변 넓힌다..파크볼 시범수업 성료",
+"source": "한국정경신문",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XVmRMblZvV05yb01qUWJSWVFXNUZvWkhBeGpUeXVGN21WNDJLTF9jNnhlZ2UxWHZyNUpSSzE3VU1aQWQ2bV9ud3NpcjBVNWFyYXc?oc=5",
+"date": "2026-12-29",
+"time": "16:50",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "[데일리 문화 지형] (12월 29일) 예술인 복지 문턱 낮춘다…극장과 플랫폼에선 작품을 만나는 법이 달라졌다",
+"source": "미디어피아",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYjVmVHp0Mmozbk5LMDc0blpBLVY2bU5tSTlLM21ISmpLbTJhODVGS2ZiSGJfTjFrOXp4a0phekIzYWtnZkY3c0NFWGEyRmhDWGFmem1paWlLd0Y1WXFQOXZrLTlWNkxOdzJXRnN3?oc=5",
+"date": "2026-12-29",
+"time": "16:49",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "빙그레, 제48차 유네스코 세계유산위원회 유공 국가유산청장 표창",
+"source": "파이낸셜투데이",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zQ0RQUE9xZVdUUWozMXFaY2diOFRhQldEZW9vVXNCSVhFMVJYd0ZCWjVOMjR0RVFzdjRmaWdMM0JTTHVTRkpYdjZmTWNkd2hlcFA0WHZ2TzI3VlRtQjNpOVFPb2gyWVhTWHfSAW5BVV95cUxOaUlXUGdGTEJQSWtqRXVxbmt4cUwtRDd6M3R4MWh2MVhNQWd2bXJJTmhIRjI4VjRUUmtjOVJzRGxfVThDVTBQdEZ5X3BZTkxqTTkzNlNKMlE5Q1l1RW84ZTJSa29wYkJWOFQ2U0FpZw?oc=5",
+"date": "2026-12-29",
+"time": "16:47",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "KGC-국가유산청, 인삼문화 무형유산 전승 협력",
+"source": "스포츠동아",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tZUZ4S0U3ck9vRGptbHZBclpkWi1aQ1ZNVmVEVkRkVE1iNlRJZHJWSG1UMzZEbWpDRU55UGF0QWIxYnFsMUdSdzdTQ3k5SjRBY0pUNUgyVERQeGQtejZqUzRrY19RUWlaVHZoX09GWUJ1Nkk?oc=5",
+"date": "2026-12-29",
+"time": "16:46",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "인천시, 2030년까지 지역문화진흥 밑그림…문화격차 해소·K컬처 산업 육성",
+"source": "경기일보",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aSV9QQS1Gdl9mM2lVdUdoVWUxR2FFbnNlcEtmemV1cDY4dTBJRDJFem9UVjVVdEZwSG1fYVVYRXNhTFIxZXo1VUJUbWtKZ1pwVHllaEZRcTdDYUk?oc=5",
+"date": "2026-12-29",
+"time": "16:41",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "수원시체육회, ‘2026 수원시 체육인 송년행사’ 개최",
+"source": "기호일보",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OTXdURE9sWk52WllOQXBvdk5hY2pwT2s1bmc1NXc0bnhHdjBjSlVOdGllSktSMzBvaWZNRHZMczdyeWR6VHNxOXZPZVQ0bVZzVTlYUmNRSTFmcXVTeDk2WVQ0WWdNUFdnbFRNaDl6MA?oc=5",
+"date": "2026-12-29",
+"time": "16:36",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 성공적 개최 공로 '국가유산청장 표창' 수상",
+"source": "뉴스케이프",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdkE4NXpaU3RsYlBEQmktdkxUXzc0clB3ZWxNSy1XcXRpYko0a1lqX0FKV01sc2lVc3ZoUHc2cGs5TnUyaFZDejI2b2poTlRXMDBtYzVDSko0TzIzUnZRdDU5WDFobEt6aEZXVNIBcEFVX3lxTFBFQkpRLTQweGxoOUxaWm5vZFhGa2ZxUWY5Rk42R1lheGJvb0RxcVhRc0ZBeDhldG9fMXg5TDJZblV5MU1vNm5nbFJGRzMwcWt5SFA5VFU0RHQwTDlEYzFJeDg3U19PRDk3ZjJwR3J1NFc?oc=5",
+"date": "2026-12-29",
+"time": "16:32",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "한국저작권위원회, 저작권 기술 용어 표준화 나서…개정판 무료 공개",
+"source": "단디뉴스",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zdV9jeU5LUnk0akNBRVozMTFlTnNvS3A0OFVGaW1LaW94LUZhZHhicmJ5T3pwLVUzTHZFeU9PMW04eUNsdnB2QUJMT1ZwT1lXZk9SR0dQVWRYb05rY3Qwb29hMEYtQ3dQekQ0?oc=5",
+"date": "2026-12-29",
+"time": "16:26",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "포천시, 한탄강 관광 산업과 기업유치 활성화 본격화되나...포천~철원 고속도로 효과는",
+"source": "데일리안",
+"url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPOTVVYnpiTTN5c1YySkE2eFhCSThIQlZDWDNPY0Nicm1xV0xnTGNCSFFjSWZKY05NUUEtc1ViOFhyT29wbVBHRTdBaDlZcGJvYWUxbHAwZ0g3aFlfVkJWdUhPT2FfR201blY5V3FpUXU1MXhxaXJxel9MUFV3OVpvZkdybkkwd01mMzZTa29QbXNicDVTckVNaW5EclhzRHd4am1aMUhtN2Iwc3hHNnRJektTV3pjcHdPU2syUHRLVWRtLTdXVnM1emhrVkFxRVFNWVdRMXQ1RnZUUmV3OTJYUzhoRWNNNEN5M185M19seHJIYTJabjVwTHViWmdhZTMxMzd6ak4wakhXVmJHNTA4NWoxVHdBbFE?oc=5",
+"date": "2026-12-29",
+"time": "16:24",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour"
+],
+"tags": []
+},
+{
+"title": "서울시 \"규제 개선 없으면 '한양 수도성곽' 세계유산 등재 철회\"",
+"source": "고양신문",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zNk0yWmx2ekxTdFV0UGdOVEgxUkhBd2FESWdPLUowQnZxX0x5WjRvOUdJalpMVFlxOGZ2YkFIY2tNa1lSYnhjU204S3l5WElrMXc3UTU2V0YxczVRTFE5czlhMTNFQ25QU3c?oc=5",
+"date": "2026-12-29",
+"time": "16:22",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "빙그레, ‘제48차 유네스코 세계유산위원회 공로’ 인정…국가유산청장 표창 수상",
+"source": "시사캐스트",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NeVk1ZTNYV0NlN0JtbzdPSW5ZNzJKMTI4RHBEaGlBbEJ0OGZMSW5BcEtjbDc3eXoxdzZFOXd0RC0wNVVHcThmXzh4SDhWY0VERzhxVnFEZjVBM2hfZVpqaGRubDduQVF1?oc=5",
+"date": "2026-12-29",
+"time": "16:08",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "인천시, 제3차 지역문화진흥 시행계획 심의…4대 전략·50개 세부과제 추진",
+"source": "여성종합뉴스",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NmVVQUtaNTd5dUQ1V3J5VVI5TF9odlk2RUV1MFRpbUZTRkNReG1VTmhJVHFYTTE3eHhhVzVFZTYyeVh0NzVSZjJ3S05GWmdGcTVaemZ5UVlDZw?oc=5",
+"date": "2026-12-29",
+"time": "16:01",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "대구 구·군 문화예산, 축제 비중은 오르고 예술지원은 제자리",
+"source": "영남일보",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TMW9LNjQxT3JDMjRHR3J1VkxrS3hDS1VxcEFsekdFa2NOekk2SE1iUld6TnkwdlFpb1BESGlBTVotTU1pTXEzX1NIX1NGSWh4N1VTQ0k1WlZjb2V0S3BuQkxoRzVIT0xzckgw?oc=5",
+"date": "2026-12-29",
+"time": "16:01",
+"first_seen": "2026-12-30",
+"units": [
+"f-local"
+],
+"tags": [
+"쟁점",
+"예산"
+]
+},
+{
+"title": "국정과제 수행 지자체 합동평가 부산시 '최우수'",
+"source": "퍼블릭타임스",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MZkh6ZUxqenlLeXpISkxXTDVBYnhoVElCVkl4dWUxV19LYWc3VG0wQjNTalVsRTNNUWlnTndXRGgwZUFzU3FSdXpmY1hGZzhtUjl1eG5TUFYzSWhsNU9aWUFnYXZDRVh6bEHSAW5BVV95cUxPN2hPaUloTy1DdlQzRHFMUVRXWk1ITjdDVS1fY3FQOVJJZS1BN283ellBck1oamRyTWdtVEUwZnIxSWlTejM3eVRUa1hISWZ1T082MTFJTDJXT1EtbS04bjJEN2tyS0t6bFhad3g4UQ?oc=5",
+"date": "2026-12-29",
+"time": "16:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위 지원 공로…국가유산청장 표창 수상",
+"source": "비즈중앙",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RRmtURG9TN3E2LVA5cGpORFJ1cFViNEVqQWpPSHF1cGNxX0liR1N2S0s0WjFrZHRUV2h5ZEhFMTZoM1dsbUppOUdZb0NrR1BtTlFpeTBoWEF0UHN0ZGJlOXpfamc3ZmhxbUoyc3E5YTE?oc=5",
+"date": "2026-12-29",
+"time": "15:58",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "서울만 가던 외국인, 이제는 전국으로…지역관광 수요 급증",
+"source": "전자신문",
+"url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQVDRkaWNYaU5pNFhSaGZkc2VSb3gxWEE2dldpVktlV3JJTzNHNmtPeGN0bnhjLUt2aXF5dFd0V1hoV2NkNjV2NHVwU0NXdw?oc=5",
+"date": "2026-12-29",
+"time": "15:57",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
+"title": "인천시 문화협력위원회 출범…5개년 지역문화진흥 시행계획 심의",
+"source": "뉴스1",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjNlU4eFF1Zko3YlR6bVoxY0lDSmUwV0pPeWlkODM2M3pYMXNaZVk4SkRPV3JEN215T1ctRTlfc2liRnZCT1FqaTR4NFp5MUFKZHEtSg?oc=5",
+"date": "2026-12-29",
+"time": "15:56",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "인천시, 문화협력위원회 출범…'제3차 지역문화진흥 시행계획' 심의 착수",
+"source": "중도일보",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzZW5Zc0hjUnp5VGJTMlg1QlljVGkzS0RHZV9XVDNhXzFnRjZ2YTE1Vjhfb2Y2dkZWdDlHSXIwMFpFV3ljRG8wOUpjbzgyZHk3b196ZzFPNWZwMTlEdVhXZTNJRGw?oc=5",
+"date": "2026-12-29",
+"time": "15:52",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "서울시, ‘한양의 수도성곽’ 세계유산 등재 철회까지 검토",
+"source": "주간한국",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jb2ZOQi1ZUzRoQkw1UGVOSTlOVFFwWFI0bmwxZ0JfMVlSSVdQdWFpWGtWMnZscFZ0VV9kMDJoaHZsZEJWcG92d0RNczQyVlFJdXo2T0FBRUlnbFk3SzBYWV9WLUk3RWRXRVl5STV6aUfSAXRBVV95cUxNX2llRmFSR0NFVDN5MHc5OXpfcG03b3h5SjlySnE1Vy1neFoyQnNSYXpQZmlYbk5Bb3c3LUZRSTlLQXZjRjhOWmdHUXVVTmU2Q0psUTBPenp2SzhFbmpOU0t3dGt6U29DQ1drUldqNzNIczNXNQ?oc=5",
+"date": "2026-12-29",
+"time": "15:51",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage",
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "강유정 문체부 장관 \"예술활동 증명, 창작의 짐 돼선 안 돼\"",
+"source": "연합뉴스TV",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HcFBNYnYwZW1QcXM4VGtPYUc2VjV3T3dtNGE1ZmpHNUdmMnlKS0hWUGNiTzloelVzaWVqVllTZFdNV3hGaElEZXk4dFhlWXJXRFA3b2lQS3NyRFZTb0JyME5ValZoUDA?oc=5",
+"date": "2026-12-29",
+"time": "15:46",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "338호 정치 줌인) 이재명 정부 2년 차, 국정개혁·민생경제·외교안보…2026년 성과와 2027년 국정 과제",
+"source": "시사매거진",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HWVRNR3Vhdzc1ak1oLUJlLUtyMkdqV1pkSmNXOGhUb2N0U09hVk42cF9IVnJ1aWZMMks4SGpqd3E0c1J3SDNhNTZxbWIxVl8zemtwSnhua2ZaX3prUzVQZ2p3?oc=5",
+"date": "2026-12-29",
+"time": "15:41",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "한국예술인복지재단, 2026년 사업 실적 발표…융자 예산 280억 원에서 600억 원으로",
+"source": "서울문화투데이",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93VjNuYWd6cEhVOW1kUktsWkF6Mmt6OEZvSVZxNUZmMi13bHZoQ2kxbDU0NVd6aUluUElaUC1seE44UXNYdzVMbERpTG8ycWZ2dnFNYnVjajdiNXBYRXV6SkYyVGJOcDV5U3NV?oc=5",
+"date": "2026-12-29",
+"time": "15:41",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": [
+"예산"
+]
+},
+{
+"title": "경상원, 소상공인 경제 이슈 브리프 12월호 발간『외국인 관광객이 찾는 경기도 골목상권…수원 행궁동과 파주 헤이리의 매력』",
+"source": "경기평화신문",
+"url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ndXJVcnRDZEt6QWd6M2VNTlM0N2UySjAtMlJ3d19OOGVpYWFXTlJGdHR2a1pSSjlfQ0JCc1FPWDZBR2VkZkZIcDZ3?oc=5",
+"date": "2026-12-29",
+"time": "15:40",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour"
+],
+"tags": []
+},
+{
+"title": "경기도 골목상권 찾는 외국인 관광객 증가…수원 행궁동 방문자 24% 늘어",
+"source": "이코노뉴스",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5US29ueHZuN2FDLWxrU25MNzZZc3lnQWgwdVk0Y29TNWp4cDEyLTFrdUcwVlpiaHlLMHRRNG5nanhxQWR4YWlxYk5Qb0ZoWkNiRnIzM2psSmkzTEJfdHQ2aDNyZUFRXy1IQlphTmRpNA?oc=5",
+"date": "2026-12-29",
+"time": "15:39",
+"first_seen": "2026-12-30",
+"units": [
+"d-tour"
+],
+"tags": []
+},
+{
+"title": "동대문구 문화도시위원회 출범",
+"source": "동대문 이슈",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE54bnpEUkcxejJfcktySmdnRHJLemc3TVZ3MzZhZXdIV1JxVkd0dVZUV3lWTC1tcUlobGJsTUpsMzUxN3BON2twZm5PZnlpX1B0Z0RIZXNjelBSWEhxa1R2MXRB?oc=5",
+"date": "2026-12-29",
+"time": "15:39",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "인천시 문화협력위 출범...3차 지역문화진흥 시행계획 심의",
+"source": "미디어인천신문",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rRUdTSmdnSzNhQ3hzTWEtTXdUQ0ZuWDQtS0NGajRIeFdJUkNGU3duX0FZS1BkUFZHQ2k5WHJSWTF6LWNHY3hGdTgwcXZ3dG94ZkpQWHhwMzJBQl96MVBkRW9LSk1qNkxqdmRZ?oc=5",
+"date": "2026-12-29",
+"time": "15:38",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "예술인복지재단, 올해 예술인 공제사업·분쟁조정·융자 확대 등 복지 안전망 확충",
+"source": "뉴스핌",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSnA5SjhQeXFRUDdxakdZcUEyTUZYMWVzc2dnNVlpTUZZYUJ4ZXlHcEdBcVIyNXlRVU1xWlhZZDZwaExud3V1V3dGWHdNaWx0NE1vd0NSRlZxQzFm?oc=5",
+"date": "2026-12-29",
+"time": "15:38",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "예술인복지재단, 2026년 주요 성과 발표…권리보호·사회안전망 확대",
+"source": "BBS불교방송",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xT1Zxby16Z00tZkJIR0U1WUpzU1g4dXJyVnJZZGNVQURwZGgtRlRndDVpNjVFLTVGZF9vTlBBX281SmFVSktYS3dNbFVRMVFEUnJRaWxxTlhNNWtqekdWdExBVnVDbGwydDEw?oc=5",
+"date": "2026-12-29",
+"time": "15:37",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "남양주시, 주민이 가꾼 다산정원에 실학박물관 프로그램 더한다",
+"source": "Queen 이코노미퀸",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zNDd4NnlnSWVJV0JJdnJCQ2dESzFmV2JnSzBTTENrQzVMc1lhZGtLRkNyYi11Qm1yNnBVRUVrY28zdW1RaWZydHZNRWZWVS16emJwWWJrM0pVRlRqU1FsbHB5dnM4RjFW?oc=5",
+"date": "2026-12-29",
+"time": "15:30",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "경남체육회, 내년도 사업 계획·예산안 심의·의결",
+"source": "경남도민일보",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95RzNDYlVMTFI2SEpIdHV1dnlxOWYza0xwdTNncVg0b09MdExneUVVUjFXNzJDamVsQ1k2LVpjTkVoeHJpSUZnVThHSkgxWjhHNjlQbHIzcEVmWFoyRElCRV9qQTdIZmNXQ2c?oc=5",
+"date": "2026-12-29",
+"time": "15:25",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": [
+"예산"
+]
+},
+{
+"title": "인천시, 제3차 지역문화진흥 시행계획 심의 착수…‘63.7% 미흡’ 한계 넘을까",
+"source": "수도시민경제",
+"url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kTDJqWDJvTkx1ZWNHRXZtR3ZvdmJXMXBHOW9aVGR4UEpnbXpHX2N6UE1IMW84dWV6UjlIaXhhbnR5SXhHX1pRZUY0cGhLUGtubjVz?oc=5",
+"date": "2026-12-29",
+"time": "15:23",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "엿장수 흥·해학 품은 ‘진도 엿타령’…전남광주 무형유산 지정",
+"source": "ER 이코노믹리뷰",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hNHFxMTI1SWJrU0R6dVA4QjNGRWk1TEdJODNhaTJWU2FnLXhzVzVaYjhMbTQ1ai1Hc1AzNlV1Vnp5RVpIMXRrbHNIdDBtZ2RsbXdDRGJiQVczN0pUQ3Yyc1J4OWN6NU9lTU5Ydw?oc=5",
+"date": "2026-12-29",
+"time": "15:23",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "인천시, 2030년까지 지역문화진흥 50개 세부과제 마련…문화협력위 심의",
+"source": "오늘뉴스",
+"url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tTXVtT2ktRENPb3RFd1RJeXlTMk01RUJTVjZGOE4teFJaQ01GXzh0dktVRm9KNnY2eS1rVHNlUExWR0Nr?oc=5",
+"date": "2026-12-29",
+"time": "15:15",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "빙그레, 세계유산위 개최 지원 공로로 국가유산청장 표창",
+"source": "넥스트데일리",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kcmhyUGlSY2tjRFpqdElkQmd3Sy1KN0RrTkZjdGM1TzlsdWEtaFJySUJFV2ctWFIxbHFqVVFNWktwMEltamtrX0tNNGRQenVzZ3RkbHBhX0NZS0wwNnprcm42aUVqYzhZLVhOQm5TQdIBc0FVX3lxTE9UU2lodDlPeXg2MlpheUlVckpTZkxpeERBTGJ4RWk3YUpkMmdMRGRjWVRqUmIycWFGYkVsTHJCWHpQaTAtbmxZVTJNWTdiOS16VkZtMWFCcEx3TDVFVXEtQU1kVGU0OFFiTThQOFBvV2toaW8?oc=5",
+"date": "2026-12-29",
+"time": "15:14",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "문화로 지역균형발전 선도, ‘대한민국 문화도시’ 조성 추진",
+"source": "서울Pn",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45Z3A2RkEtc3phOUdfY3NOdGlzOENNZFh1T2xsUlFzM2ZvdzBKUDluUTUzajc2MjJSRlRxcGVpcTNnLVZnb2IzSkI5UUtNWHJUeG9adTZIeTRwQzd3a2dzYXZIb25PUUUwUkFzMlN6b0pROHF6SWxlRlFoMA?oc=5",
+"date": "2026-12-29",
+"time": "15:12",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "저작권위원회 \"저작권 기술 용어, 10년 만에 전면 개정\"",
+"source": "뉴시스",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44bDFHYWFyV3MtMGhoam5WNS00akFzM3NhMUdRcHY2QU9UbnV2NEJDcU9WMnQ5czV3Sm14WDNOcWppYVlhVmI5cE9FaUdFZkNSdmlOTV9FblpxVmdHalplVtIBeEFVX3lxTE9vN2ZBVU9RY3JvenB0ckNkYlF1MDNVOE9rX3BZMUlVSXZyaVdqU0ozNHVSLURlMnNQd2cyMG5ZdUpYTHJCZjN4ZXFsR1V4aHlCQVVGaEljcG1ocmhMMnM3M1h1Q0JTQXJaU0I1bllxWDRFLXplM2Y3Tw?oc=5",
+"date": "2026-12-29",
+"time": "15:12",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "한국 유도 레전드 김미정, 스포츠윤리센터 이사장 내정",
+"source": "뉴시스",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MRlRfNTRUcGZod0FtcG90b1MzMmlHcC0zLWUtR2xsM1o5Uk5KYzg3YV9vbU5NZEFMTElucDJQSTg1VnVuSXd5Xzd4T1NPNlJYbzdmTDdDemhjRXBPT19zZtIBeEFVX3lxTFAyMENlVUJvbkR4MjYwMDlkbkJ6SzdFYjdLcnd1T3VTVEhLQ1lYd2JXb09URzVZcDZwNnBqdkM5QXRSSmVMNk9LSlFLLUVRYmdwUXVzaGJCTEhfaVVqdDJYMkNNM2tNRW85dmM1bHpsSGFFTVJZcktFRQ?oc=5",
+"date": "2026-12-29",
+"time": "15:10",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "빙그레, 세계유산위 성공 개최 기여로 국가유산청장 표창",
+"source": "뉴스핌",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUHZDV2VSRzA0NHhwcUJuSnp6ZzVMTHhvNmtXdWNEWi0wSHZwdGpJZnV6Y3YxVmFzNmp3Z1p1Y0NZVFp5Nlp0cHI1UUMzSGFXUjA0Rm1xYnEzVDhW?oc=5",
+"date": "2026-12-29",
+"time": "15:04",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "용인문화재단·경기문화재단, 경기도형 생활문화전시관 ‘세;간’ 12호 개관",
+"source": "서울문화투데이",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QS3lQakh1RXZ5dGV6QzZHeU1VOERrV1F5N1A3MUc2bXFoYjNnU2tyQzR0SjFFVW9mNzZQQ3NFbGNWNjNvcDF0b1BhRVpJUUdlVmFIOGgzR0xUOEdsZVRKaEJUZzEwMGxrLVBB?oc=5",
+"date": "2026-12-29",
+"time": "15:00",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "[식품] 삼양그룹 3억원 성금·농심 상하이 신라면 체험 공간·롯데웰푸드 4억원 기부…파리바게뜨 키링 출시·빙그레 바둑대회 및 국가유산청장 표창",
+"source": "웹이코노미",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VOWduNTRNQ00xYUFEeE1MWnJxbUFUeTlQbUNJV0hUcXBXalR5Y2Y5dnJ6WHVRT3p2dkV4U19PemszeWhBclR5blZJeHdXMF9CRFBhR2F5S0JJbWhiTUJpNjRJSUxoazh3WU5nZTZvb0Ixdw?oc=5",
+"date": "2026-12-29",
+"time": "15:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": [
+"예산"
+]
+},
+{
+"title": "빙그레, 국가유산청장 표창…유네스코 세계유산위원회 지원 공로",
+"source": "파이낸셜포스트",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GeUlETTB1WWVyYXRnRXBYRG1zeC1EX3FIY2FISlg4dTJYT1FmemJ4OGFBYW8tTnpyR3ZFa1RHMWtIVC00ck95Y3lVUUZEcjg4dk8zSUFrT0p5bUNyUHdXOWl2ZEJIUE4zRnpQQjdBdXRfcjB6?oc=5",
+"date": "2026-12-29",
+"time": "14:55",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "강유정 \"예술활동 증명 제도 불편 해소\"…\"빠르고 간편하게\"",
+"source": "news.sbs.co.kr",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPczlCS3IxdkNOcjgtWVpzUzgzMVpHLWZIeGcwZmctQmFXOVFyVnVub2lMRDNfek1WQ2J3X01mS3dMLU9yQmFhWmx2SzlHZnYweXN2TnExMlVFcXhoMlQ4cDIwOUp6aWxWRUR1SU9GdThtWVVLTVhkSjN2dzFWbjhlc200R3RoWlZqd1NQWDBZaw?oc=5",
+"date": "2026-12-29",
+"time": "14:53",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "바나나맛우유로 알린 세계유산…빙그레, 국가유산청장 표창 수상",
+"source": "이투데이",
+"url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hN0xidmV1cEVLVkc5aFF5WG1WYUxabDUzYTFTLU1ENl92NDFObjRvOXNHZ2xheWtFbGk4NjBVNjNGYjlid1pERjB3MDZiaTBwSzhjcg?oc=5",
+"date": "2026-12-29",
+"time": "14:53",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "\"바나나맛우유에 담은 우리 문화유산\" 빙그레, 국가유산청장 표창",
+"source": "뉴시스",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YWHdqY2ZEaE1wcF9IZVpKMkgxdmFtdFF0UzMzc1dzbTljN0ppdC1CSkpHOUtueS05X1gxc2dlUFpTaVYtLTBqVkpKQzJlQTd2TjZZeU9VZXJmZXgzZ196VNIBeEFVX3lxTE1XT0tQNjZ1bzFUT19kRE02Ty1EOXJ6ZzFFVWVMdEdtdVNMX0ZPbTJ3UVJ1Y2RSS0N2eVg3clJDMzlkd0ExQkNQVDJFOFh5c2FxLXNFTGR6b1d1QkVRbC1EVmJ6TkZZZlBTZWVxd19zOHFDazYxSVB2eg?oc=5",
+"date": "2026-12-29",
+"time": "14:49",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 성공 개최 기여…국가유산청장 표창 수상",
+"source": "이코노미사이언스",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04eC10SWRNcklIZVZWeFRoRnNMNTNabDBlMi1WX21YZlNsT0J1ZVJXZkZhRzFzZUFsQVhwRW9kNW83ODEyQUluUV9oRU9MWmxJbUM0TXZwdFdiXzkxeTlJaW8yYzNVeFRzQ2RyYnY2dw?oc=5",
+"date": "2026-12-29",
+"time": "14:49",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기도체육회, 2026 경기도체육상 시상식 개최...체육유공자 92명 포상",
+"source": "경인매일",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pckhGbXBCVVRDajVjTUVhYnoyRl9FQVhESmUtY0ZWUFlld1JvdkNTSzZ2Q1lMMHhOcWk2RVpDQzJ3WnZHb3VNNU9EbnVobVJhNjlnOVBBa0FvcUp4MG5JazhBS1lwUGpF?oc=5",
+"date": "2026-12-29",
+"time": "14:48",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggsports"
+],
+"tags": []
+},
+{
+"title": "카카오, 이모티콘 창작자·예비 창작자 대상 저작권 교육 콘텐츠 제공",
+"source": "아이뉴스24",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwTEZsaFdlVUF0RVR3RUdSWFU0djlmd1h4TlNya2pTMkZnZDFzaHN6SkxuQVNtUEVOOW9BeEFlSloxSFdOdFdkT05Rdw?oc=5",
+"date": "2026-12-29",
+"time": "14:44",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위 성공 개최 공로 인정…국가유산청장 표창",
+"source": "메가경제",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12N3EwY08yUUdqazdSemlNUVU4WU1lMWVWTzJ6cmUwcmRGV1lMUkJGeFI3ajBmQ2E3U0NDeGFkWmN6anhDMG9weWx5NGJkMHNqVXp6QXdXZFdtZm92dHNkaW04cXZZbzByZlRiTWRoU3o4dlkt0gFyQVVfeXFMTkU2Umg2TlZSaTFjTFpFNmhzSEI4allhNU9JdGdCNncxVGR6SHphZU1Ta0psM1M2aFZEaDUtRjBZTGZUalpma2NKbTBBeU9XYWxrcXUwQU90eUgxMzVzaEk4NEJQZ2RQeGd1YWNqUEJHVGFn?oc=5",
+"date": "2026-12-29",
+"time": "14:41",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "서울시 \"규제 개선 없을 경우 '한양의 수도성곽' 세계유산 등재 철회 검토\"",
+"source": "데일리안",
+"url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbm5nUDRPM1J0Z1NSUjdSSVdWYzdlTkV1TzA4SmZha2F5ZDh4VUp3N0s1MnpmRXZFa0YzdFN0VTZab005anlWb3E0REp0dTB0UnNGTGhZUEo1T0FYTjBnaGZEMGRuVFB0MlU0cDRBUnUyUUx2NVpFNjNUYWNlbkdrX3dxUThuTTgxSEotRnZHa2dkXzNCUjNONnh1RVBIY2toR211amxzRTM3UjA3bkJvVG9aejdYUWhaR3Z2ZjZyWnBiWm02UWlOSkdfTzRKbndneFV5eUtoYldGUXZPNXBueEFQOGVuaVJsUWFEcVdYMTh5emNVSWRfbDV0ZDM4WmtQOVZJV0R0MnlWWnRRYmc?oc=5",
+"date": "2026-12-29",
+"time": "14:39",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "한국예술인복지재단, 무대 밖 예술인의 삶을 받친다…융자 600억원·산재 가입 3.6배 [PS]",
+"source": "스포츠동아",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5STXNSLVJhUkxDdjNGNFpmbkpjODhOa2NhdGFZR09ZYzRxZUdTRkh3blBrRWpPSG5aSmIzMnhfYnk1ODctY2VxWEVlR2tmTzRpZm1EVTlkb21aNEFYNUJoVUM1NFdLejkxeHkyWlFwSQ?oc=5",
+"date": "2026-12-29",
+"time": "14:39",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": [
+"예산"
+]
+},
+{
+"title": "빙그레, 세계유산위원회 후원 공로로 국가유산청장 표창 수상",
+"source": "비즈트리뷴",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92b0pnWW04Y2NaeDFVUzBuUUo2MXppa1lXNGNfbjdWdmhVaVVFdTRpMUZVRGpXNm92eHB0dDZPb0NxUE5YM0M0aVNGaUZvM3FtUTU0MDFKY0Y4S0ljUG5ZeUZCZVBHVExPM29aYVl5YS0?oc=5",
+"date": "2026-12-29",
+"time": "14:39",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "[아유경제_부동산] ‘한양의 수도성곽’ 세계유산 등재… 서울시 “재산권 보호 방안 없으면 철회 검토”",
+"source": "아유경제",
+"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02VDhBVTBEQTZ1LTNPal9taEZwMTdJSjh5SkZNeUdYblB0SzAzVlZfWXd4UWtwNGJab0R3enp6ZU4xc1lWa3ZDZEsweUhfWnUwdjVEemxuN3NQUjRfRHRncTc1YjFveXFZejFN?oc=5",
+"date": "2026-12-29",
+"time": "14:38",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "문화체육관광부는 2027년 주요 과제를 시행합니다.",
+"source": "Vietnam.vn",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnl2cDNoUXIzYUZPZTVoRzNjak9SQ2UtUlJkRXpYWjZnbGpXMVhfdnpDWWlYSjZ6RjMySG1obWxLemFJOXVRN3ZxdHRIMDhxcUNCaEVmNFZ4R1I4dTZzbXRHVnpoR0FlbV9EUnZ1QmpYNGdIZjRvTmwxQk8tWUlueUxpYzJpcDJWZHlROEtUMlgxQld5VVVuZk5oYlkxeVE?oc=5",
+"date": "2026-12-29",
+"time": "14:38",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "카카오, 이모티콘 창작자 위한 온라인 저작권 교육 영상 공개",
+"source": "시사캐스트",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEbW9vNTNmcmdmV2g2R1ByYmg2bGUyZUdJSkdIN29PRm9mUm5DSTJ3ZGdNc2NZUEtVNVprWkR1N3A2bnh1NzVqUDVUeDcweUZCeWo5NWRlczRRMnV0cEF4TUp5al80T3lu?oc=5",
+"date": "2026-12-29",
+"time": "14:34",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "한국저작권위, AI·딥페이크 등 저작권 기술 용어집 전면 개정",
+"source": "지디넷코리아",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lTHp1d1dTNk9SOHNzTXQzTGZRWHNTakdVOXU3QTROTTlDc2xfY1dfajE0eU1kV1hIYjJxSDFwRjE2Q1JtMG1wd3BJd2IwNkNwcDQ3SG93?oc=5",
+"date": "2026-12-29",
+"time": "14:27",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "빙그레, 바나나맛우유로 세계유산 알렸다...국가유산청장 표창 수상",
+"source": "팝콘뉴스",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUVFU1X0hTM09CWGpFYnRZcERFSGRKWll5b1VXUFJjYTM0dW5iZkJ4Mk1WdzYxaW8wQW9sSEQ0TVg3bi1iX2M3ZlVibVUtd2pSSEZxRXdzdkVMTzU4UkVRZXd3ZkRBQWZyTzRYTlBn0gFyQVVfeXFMUFhKQTZlbEgxbWgzX0pvUUlnRmRIQUVUOVliTW9hTG16MFB6NkpEdEZNYVAtc2IxN1N3X0VISXE5M3JKcHU3SHEyOHpVeWlLLXJXTHFhYlM3UGFYQUxFUEh4elhlcHFVX0xieXBqRWhKakFB?oc=5",
+"date": "2026-12-29",
+"time": "14:22",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "파주시, 공공야영장 관리·운영 조례 제정…시민 감면 대상 4곳으로 확대",
+"source": "매일일보",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnOFhFeDFPZXBraDEyejAxQWtZbGRabFNpUU5BbThpaDdhejFWOTk5SkhubWdZQU5zVzBzY3BrS25kcGxkLXpncy10bFZKdjdRTDNRc0hBUzIxbHlqZWdBN3dpVUE?oc=5",
+"date": "2026-12-29",
+"time": "14:16",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
+"title": "‘용지 큰줄다리기’ 전남광주통합특별시 무형유산 지정",
+"source": "광양시민신문",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41R3dQTHJkc2d6SlRFemVsQ2VjNTFvbGF5Q1V0cUd3cmQ5R3AtdGhCbmVnNTN0XzFHYlRwcVgzN2YxM3R6UUtiQWJYNnQyS21IeWVpM3NfbUlZeG9DeUhqVGw4eXZIWUl3bFHSAW5BVV95cUxQMUNycGVGX0l3bkc5d1RsZG5Ud1g0c1Frbm9nUG4yWVEzN1BZNmZzMDVSa1JEVnR2RUVzeE5wcDB4LXcwUXExaDNidFpNaGEwNjFyWFRZaGhHYl9hOXpyRjEzN2Y5cXktaGFxVlRQdw?oc=5",
+"date": "2026-12-29",
+"time": "14:16",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기문화재단 실학박물관, 남양주시·주민협의체와 다산정원 관리 협약",
+"source": "매일일보",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WbWFGcUlqR1Q3dkNwQUtBQ2FzMWpMV25oY1hjU2szQ1ZDa09hbXpVeUtZXzRvbklrNVkwMi1DUlAzRnRhWm12emRHSWxXbUNOdl9YM29yT09wNncycVFuSGY1bjc?oc=5",
+"date": "2026-12-29",
+"time": "14:15",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "총리는 문화체육관광부의 2027년 과제 이행 회의에 참석했습니다.",
+"source": "Vietnam.vn",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHVuNG51RmE0TnhuOVp5dEJQY2NKTHUzRkR3YWFleFdjMmZuaXFud1NjcDNwSnB4VXFReTBpSFFXWVNjOFgzVkhXaGl6bFpKVTNIWDZzZVRucE1KVGxxN0pDeXpqakVVVzlVZGo4UlRQaGpYdmthZjlSNTJ2bm15NzlPQjU3TXBrRmFJaVdQOUszbEZrdVdzSmxjX3U4X0NxdTVxOWEzQmxoLW9VYlZVaA?oc=5",
+"date": "2026-12-29",
+"time": "14:15",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "빙그레, 유네스코 세계유산위원회 국가유산청장 표창 수상",
+"source": "조세금융신문",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NUXJLQXpHY2o3TDFYMF93M0M5Nll6bzJyUEhDVFlXRnQ3blJvdjVKVGdRcEUyR0Fydl96MEdJaUNtVW5lY1AwY0MwcXpNNG9rS3pOc1BCVGVJQmxXSTJlWg?oc=5",
+"date": "2026-12-29",
+"time": "14:14",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "빙그레, 48차 유네스코 세계유산위원회 국가유산청장 표창",
+"source": "글로벌이코노믹",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkVxUTJyTldYS2VsUGRFWHI4WjNrZW1COEpxTWZtMXFNVnppcVo2bXYxNXJselZRYnAyblZ6QTBNTGlwbzhxTHYwb3ItaVJRT3BCSHB4Y3ByelpfLU5ic2xOWm1WWDVweEotaVMwc21Ca1F3a3BrLUhwZGd0Y01EbHBYa1VObW9YNmVN?oc=5",
+"date": "2026-12-29",
+"time": "14:10",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기필하모닉 예술감독에 지휘자 홍석원",
+"source": "뉴시스",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QSGdpNTJfUjl5QU1FZzRZcW9TRnhoNmpJTExQckZzVVZ6TVRSQWhuM0JMeTZ4V3cxNGR1MTRJVWR6WVNvZFJRTGN6MmZhcjdrM245NkdhQ0liZTV3MEloQdIBeEFVX3lxTE5PX2JZX2JPUlpMVEpwS3FKcHRiUjN1R2UwRy1zQnlPNEF2RnlHNkh4Q2lYRU9kSlhacElPb0k3YjlJUW40Ukw1Qk5tNkwzSUZ2bEFDeEcyWFRFUDc4ZWU3ZzhDZ2ljWmpjSXB1SGowd3BkUHluYWZxOA?oc=5",
+"date": "2026-12-29",
+"time": "14:09",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
+],
+"tags": []
+},
+{
+"title": "올해 예술활동 증명 신청 건수 10만건 넘겨…문체부 “신청 간편하게 제도 개선”",
+"source": "경향신문",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzTENRRjRDMFJsRlFOUnBDaEFBUVFpOWtnWFZqVGtpLVpDTHZZblVsQWJlTjFtY0tHZ1l2SU1rS09tY2FCUUZ6SDdqblNhTzNFVUNyaGpQRHhGZ9IBX0FVX3lxTFBKancwdm81Tl9pLTZvNjlzU3pXNXRLSzRZd3RpMmtwT2hQUkt3MGp0ckFQc0JKRGdvR1JVSFpfS2ltZEs1bVpUVjJ0dWdGOVhVX3hXUlN1aGpDYzNqMGdv?oc=5",
+"date": "2026-12-29",
+"time": "14:04",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "생성형 AI 시대 창작자 권리 보호 강화…카카오, 이모티콘 창작자 저작권 교육 무료 강좌 공개",
+"source": "인공지능신문",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9saFpCbjFLMFYzMWUxcTR5bzdwMTcyUXEzWENoNlZVTzF5aGtBRWdWWkhwSDNnaGE4UnFEYkV5cEhaOFRSdEFSV2liT1BtNDhxd2tQOGYtdzNBTmRpVHFGcF8zaWNXNEk?oc=5",
+"date": "2026-12-29",
+"time": "14:03",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "'한양의 수도성곽' 세계유산 등재 추진",
+"source": "연합뉴스",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hSEU5WjJrNE9kTWR3bVRkT3lsZ0FNcUFzU2ZsS1JPNUpBNExlLXZVYnAzUE91VWdzenlTYmJQYXQxRHNfYkI1eFRZOWJGN2hKMU01aHAyREQ1WFXSAWBBVV95cUxQN3Jmb3hXbWtWdml4RTBPd202TWV0d1FiUi1ldUswSDdyMFlFNHZNaEk4Z3lqS3Z1MUhOY1JMQnVLdzF0LTRCOWc2SF9sOHM0WjZEaUppYzNZSC1wU2l1OF8?oc=5",
+"date": "2026-12-29",
+"time": "14:02",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": []
+},
+{
+"title": "강유정 장관, 예술활동증명 손본다…“서류 간소화·처리기간 단축”",
+"source": "이데일리",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaU9JTDBSTlQwVUFSQUYyUENJQXJEeXBoZ3BiOVMtNGhtRWJDQzlKY2FmSzZhYzFlcGpEUlJOa1FkYzBwUU1hZ2pIOFlYTjBncWJ3U1lnYTZwdTZhOVc2OHlYaERWbDdIVXJ0TTZzZ2UzcHVPQlVNV2dEd0ZFd3Y1bg?oc=5",
+"date": "2026-12-29",
+"time": "14:02",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
+"title": "'한양의 수도성곽' 유네스코 세계유산 등재 신청 철회 촉구",
+"source": "연합뉴스 한민족센터",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rRUZqQ053MTcyWlRLZllQRTAxOWpaNi1GT2hzYzI2ZnMzMDF0NFB0SFVqOHFWbVdCWFJFdTBnLUZVQXB0TU9PTUJORm5EUDNEVkpaMTdkeWpXdm9XNmNkaTlvMlU2R2xIXy1WQVEtQzFZenhy?oc=5",
+"date": "2026-12-29",
+"time": "14:01",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "관광객 몰려도 지갑 안 열린다…지역관광 딜레마",
+"source": "숙박매거진",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13RGVzTHM3a1dXVjhabVRCemJ6d3otRlJrX2d5WWpMZE8xMVlNd1ktMjItWENSMzFKbXNJU3lYNTQyZUJTam1wVm1IY3d2bXNQYlg5bWxhUV9qbFROQjhsMndpZ1BpTFA3dkd6UWExUEYwZw?oc=5",
+"date": "2026-12-29",
+"time": "14:01",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
+"title": "K-콘텐츠 중국 진출 확대…'한중 문화로 가까이 TF' 출범",
+"source": "뉴시스",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zRjg0dm81RTBZQzF6UHY0SnNFUlRPbEVraU9MZkkxWkxtdVEwa0JBVVk4blo2RnRpMFdkclFJdGlmUkhOY0xBb0NBeTJ5UDVXNEFYMFlHY1RqQUthMFFLd9IBeEFVX3lxTE9TM0hLck9SazJvMDl2VDVUalF6dWMxQVZKTkNaWGFzaXVaclg1c1RYQWhsQXB4UWctaUlwb0RzM0ZvdkwtZ29tSmR2RXdhWUZFOGYxdHloeWlSWHVnc0tBTnhxR1hPbE5mVGtRVm93ZzJmSlp0cXlxNg?oc=5",
+"date": "2026-12-29",
+"time": "14:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "광양 용지 큰줄다리기, 전남광주 무형유산 지정",
+"source": "남도일보",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tNTVTNHprc3V6VTZZZHcxMFU1WVBrQU9tVVBtU1hJVkRvcmFLS2djN2JFWWNpMFJydGNtejM0OTRqcjJSUTJyNm9vODdtUlVqbDY3ZXdjV1NwTlcySnV2LUl1Smp1dVpSbXhkbNIBcEFVX3lxTE45bXlUdEhSVTE3bG9OT2N3amR2MUVvOThwZmRrOEpaVF9qN29TLThPTElGdTRJUjB3VUx0V2ZhZzJ0MzZiaTAwem5vb1FiSENJTk0yS2gyeDRMaTM3MkNkam5oODA0NDlhTWViNUpUNHU?oc=5",
+"date": "2026-12-29",
+"time": "13:55",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기민예총, ‘예술인의 삶도 민생’ 경기도 문화예산 삭감에 소통 촉구",
+"source": "경기신문",
+"url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QYjhBcDNseVBpM1BlYXVGQkltVnBVWldERkNyMEtPY3p6UmRuQ3pnZTFsSi1EUkVEaWFYaV8wOEhjcl9xbTRsOTY5cHBiVjZfbWFQeU83VnRJVTl1YWs2MW13?oc=5",
+"date": "2026-12-29",
+"time": "13:54",
+"first_seen": "2026-12-30",
+"units": [
+"guk",
+"d-arts"
+],
+"tags": [
+"쟁점",
+"예산"
+]
+},
+{
+"title": "고소장과 녹음을 문자로, 사건 서류 작성도 초안까지···경찰 '수사지원AI 2.0'",
+"source": "문화체육관광부 한국문화원",
+"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONGpqTWlRMFpWN0hLRXljVUtQekpkOEpkSEctVjlsQzdKZjBybl9LcHN6Rm9vUnZzalRZS0gzV1VZNnYxRHowRkhOYVV4SEV3VjFtazlLSmZsdkR1NXFacmZOTFZ5dG5ueWp1QkNiVVZISE5rRnVRd19uSjhYVG9VLXFaSkwzRmZsbDJlaGJaM1dCOU16SEYtcEpDWnJ6TmkzMXV4VU1Reng4MjJ2c01vU3FsMm5FUlBBSHF3M21OQWh3bjlyUjZ0ZkdpTzRtSW93cmFqN1lZZV9Vd0xzMGVJUjBNMU05akxENGRtdXotZjlUekU4aVE?oc=5",
+"date": "2026-12-29",
+"time": "13:54",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "남양주 실학박물관 잔디밭의 변신…정약용이 아끼던 꽃, 주민 22명이 돌본다",
+"source": "주간한국",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVcm05SUE2TG1SQzVPeVFUQkNzWnJQZkp5MVdqbGtZMFlFLVJvNWR3NDBwSWl3aXlKbFZfdGtiSHQ5N1VPV1ZOS1JWbVhtU3Q4czdFVUJnWTdXdWlPVS1TRFYyVkdrTGNBVVZ2UnZkUnTSAXRBVV95cUxQZWNMOUpINHhoUHJKVG8tSEdtaDN4WDVlby1RNUd1OHlWWUZZTUF6ZDJtWWJOa2Z3TVB1LU1OZWNEc1AxbWR0Rk9nOUlHMmMxYlV6RmtJVWgtdWdKOTdiWTY4UEpSSzQ1MTNwZUl0dWtQZ05zRg?oc=5",
+"date": "2026-12-29",
+"time": "13:50",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "빙그레, 세계유산위원회 성공 개최 기여 국가유산청장 표창",
+"source": "스트레이트뉴스",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00TWpQblJDOFZ5eV9Rc2RsM1k4YUNaRzhMd0RocW82SHhlR2diNXBqSXdFLVBsNlMwZzVaSDBoNlowcF84T1VrbUhBYTA4S3QzdzN3VlBQU05fZTJNbFZ5TTlsVlptUkw5MEhjX1lJTk1GTEnSAXdBVV95cUxQa3JCRkRZdFdVMFBnck9YaDBzT0FBSlJCT2hpZ2pnbGp3bi0yLXI0bmRuR2RxNmRQSnFMQ29HRkt6SmhZSGk2eW9xWExLcG5IMVlyZWZmeVdxaUtqSlZyMEVUUFlwWVpLU0I5MmRuX0d3Qk9PQzhjWQ?oc=5",
+"date": "2026-12-29",
+"time": "13:50",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
+"title": "카카오, 이모티콘 창작자 저작권 교육 영상 공개",
+"source": "뉴스핌",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KUjUtRk5OeW9QU2I2cnNvWC1rU2kxZzhQdU8yU3Q0UXdPeWN5UVRpZ25kVzF2aDRyRGROMEY4aDc4TFQ3cGFIaWRSUF9neEg1dkdjR19rUzVsanZQ?oc=5",
+"date": "2026-12-29",
+"time": "13:46",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "안산시·한양대 ERICA, 관학협력 프로젝트 우수팀 시상…상호문화도시 경쟁력 강화",
+"source": "팍스경제TV",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWSHl0c0JsWUpHVUZMQ3JENzhYb3Z5eXdxRERqSnFOUDBhM3QzelBtRW1EMVlWTS11QzJfUUprTFU3eUNDd1d0X196UjVVR0hzY0VYa3REQTFJQ0NaSHNGQmt4U1J1czg?oc=5",
+"date": "2026-12-29",
+"time": "13:43",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "[스틸컷] 내년도 핵심 국정과제는 바로...\"지방이전\"[전문]",
+"source": "데일리브리프",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00NzJGY0VaaHJWMk5iX2VEckhVUUxrRXhWdVV4Y0VTUTdNUUxGTG5lZ0NSZzhGTDdDZWVDUE9KVUFvOWJrc2xIZ21VRXRnNHBnMWlSVkNRY2lzM3JkM0plOVRIYUNiZGtQdFRiakZB?oc=5",
+"date": "2026-12-29",
+"time": "13:42",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "안산시, 청년 시선으로 상호문화도시 브랜드 다시 설계한다",
+"source": "주간한국",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41R0ZvMDJfd2ViU0ZWY0FYWTF2MFlpc0MzN0pCYVdXcENCOWdtZG0zeU85MEthLVJDTEJiZXdHRGtuaUxFZmx2bWtuUHRTVDJOZjZFUjBOc3dITUhRbGVtTmNCdmk1amVvWDB5X3dFWmbSAXRBVV95cUxNYkZ2czA0NVlka0JuNjV2LThEd3FsbnZzVURrZ0s4REd6dkpIeDZiV0Nhc2V1VnRKZEV3NDFha3pvN0k4V2Z4Wk1fazFYT1JHTHM4LWJKZENrX0U4RzQ5VVpqMzh2aGtaMUNxb0VDZVVHeWJoaw?oc=5",
+"date": "2026-12-29",
+"time": "13:40",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "카카오, 이모티콘 창작자 대상 저작권 교육 실시",
+"source": "파이낸셜포스트",
+"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhYldHRFR2dmVPRjlodmZxVmpYMUEyMXBjeDVwQUw1TnQyeHVHN2JDcHF1Y01yVDFJRnNtNTRYenNENmVYRDNFM2NRWVR0ZUZReklHYW5UNHh3aWNEdjdyNHBxQ1JvWW54WGNoMXkxNDA4ZVJm?oc=5",
+"date": "2026-12-29",
+"time": "13:36",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "김제시체육회, 2026 체육인의 밤 체육상 시상식 개최",
+"source": "투데이안",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnemhJb1BQbUFQaFZuMjQzOFZhVmVrSXNDVHY3VWlFRlNxVERYRFM2aFNldFA5X1pQTG9VM3pMbTRnUmhjMXZPcDF4UjJmUHR3cmFvdVJJc0tuaTJwVGIxQzNiXzYzQVp1Qmc?oc=5",
+"date": "2026-12-29",
+"time": "13:33",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "장용휘 경기도극단 예술감독 \"31개 시군을 무대로…도민 곁으로 향하는 경기도극단\"",
+"source": "기호일보",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55V09kWkR0ZFB6OGd5Zk13cWJ2ZFhYblZNT0tXRTlwSW5pV052VjBCNVg2WTdiUV9CdHF5d040VHdTWGE3dHR3bk9xampXVnJ0c25MVDA4T25tcmZVRDZaUE9aZWdOMXZ5dllZTURZdw?oc=5",
+"date": "2026-12-29",
+"time": "13:30",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
+],
+"tags": []
+},
+{
+"title": "경기필하모닉 신임 예술감독에 홍석원 지휘자",
+"source": "기호일보",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBa0pFRTM4U3ljQmJ2LUtwdmJkUXprTFFzcTZlamFVbHBKYjZFRl9TS2g2enE5aUluVTVCdmlXS2M5Qjd0M0xiSVpIa3dqZlBESVVVS3NhcEMwY2xpMGg0T0lYWlVBeG1YMEpaTjlPSQ?oc=5",
+"date": "2026-12-29",
+"time": "13:30",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
+],
+"tags": []
+},
+{
+"title": "2027 청년문화예술패스 신청 대상 및 지원금 정리",
+"source": "톱스타뉴스",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrd0NMU0JqZGNhLTFBX2NKOWxzY01vZ1RBXzJVbVBlOWM3a3ZYNzlmd3R2Q1hWMkNzc19tYXNmdEpxQW5UdWN4LTc5VU5GaUtKU2ZjajJiTGhNQ0ZIM3RRWGNMWEt6b1dxUzl1MHc4cjYxQQ?oc=5",
+"date": "2026-12-29",
+"time": "13:30",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "격렬비열도사랑운동본부, 격렬비열도 가치 보전 교육 및 지역관광 활성화 포럼 개최",
+"source": "충남일보",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSUGdtZThyVWxCV3lvR3Mya0k2bUJpczRyN0lBb0RiZ1Q0TjV1c1hMV1k2aHdDYmxuQjZEX2pRUDlrQmNyRlVNamJRM01ULUs4SUZCMElYenp2SnNONEtjbWpQTjU5S1FkNHB0N0pIZzRuUU0?oc=5",
+"date": "2026-12-29",
+"time": "13:27",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
+"title": "화성특례시, 2027년 전국체전 성공 개최 본격 시동…운영위원회 400명 출범",
+"source": "시사통신",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YV0FCWTIwUlRXcTJkYU1vYWlQVVZZdlBqX01PaHRLUmd0UTVhQnMxZ2dtM09WU1NlRHVZMHFkYlNjYkVnekNVcFZVRTdwNzZnZEJMYW9MTVI0WmZGc0M3R2tWdWx5NU1V0gFrQVVfeXFMTXhWZ1BkSVZJN28xcDlMc0dxVGllMmhOUVdPUXFvMVh1VTZZcWYzVjVxSE1PaWQ4NWZvWFNEU0FScmVVZndhR01LQ3EydExXM2IzUlJlbjVmekZ1ckhfRHhJS3JfVzRKdjJ2UnM?oc=5",
+"date": "2026-12-29",
+"time": "13:18",
+"first_seen": "2026-12-30",
+"units": [
+"d-games"
+],
+"tags": []
+},
+{
+"title": "서울시, 한양 수도성곽 세계유산 등재 철회까지 검토…주민 재산권 보호가 관건",
+"source": "https://www.ppss.kr/",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZYzFCNkt0c3Y0a0JPSU5NS1p6Y1ZXbDY2WEhEalB3ODNGSWM3eWpIdmRvNGpZOWlDVUQ1cDQwY05nc2NvalRVU0hlRzFra3pMVnlvQlRwT3ppaUNuUUk4YnlTYlc?oc=5",
+"date": "2026-12-29",
+"time": "13:18",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
+"title": "전주국제영화제 출품 공모 및 〈개인과 군중의, 몸〉 선댄스 공식 초청",
+"source": "한국투데이",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02NVVNRGdGc29Lel8xVWlkQ08xNFRnR1JVcG4tMUpwdld4dGlGY0lCSEttenVTZW1QOTgxMnhtRkNfMDRxajEwaGJMXzJKdkR2QUlmLWZoSkpkVTRvTGtDejgwS0dIRjFlSGc?oc=5",
+"date": "2026-12-29",
+"time": "13:11",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
+],
+"tags": []
+},
+{
+"title": "레민훙 총리는 문화체육관광부의 2027년 과제 이행 회의에 참석했습니다.",
+"source": "Vietnam.vn",
+"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUF9xcGRTU3RwZWhJMXBXVE5fWWtYOGhxdFdtcDh2a3o5TFFFU1pDeDVhdHV2YTlTcnhQaDBRZDQ1M1JUUnRzVWZtWUlMVE45YUdZcDdmMElmWVFydzJXX1dnQ0dDLUV3S1hNbVRBVFBrS2tEY1FNVXIzVmxVc1FwN0ZOSklSMFp3S1ZSUkVqcDJEVkZ5aHhxbVhaMTM5dElxM25yMm1TYXJIUW9fNUttWGQ0Y2xrS2I1ZEZ6MDFpdUNyZw?oc=5",
+"date": "2026-12-29",
+"time": "13:08",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "서울시, '한양의 수도성곽' 세계유산 등재 추진… 주민 권익 보호 전제 조건",
+"source": "피디언뉴스",
+"url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XRXhacjV5Si1ONGtfQlRWaEFnN1FzdTl4MnlYaG50WVkwUm40VUhOM19tOEx6RXl5TDB6cFo5ZldlVm4zdXRBcTQ0eUNFaWh6ZVFRWjlnZDRzSmhq?oc=5",
+"date": "2026-12-29",
+"time": "13:02",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage",
+"f-heritage"
+],
+"tags": []
+},
 {
 "title": "서울시, '한양의 수도성곽' 세계유산 등재… 주민 권익 보호가 전제돼야",
 "source": "뉴스다",
@@ -337,6 +2891,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-contents"
+],
+"tags": []
+},
+{
+"title": "잔디밭이 마을정원으로…실학박물관 '조안 다산의 정원', 주민 22명이 정원사로 가꾼다",
+"source": "케이트렌디뉴스",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GenZNaXdUeUtsMEZFSzU3Y01Lc0NfaG45SlRyc0lnMEVMd2tBX1MyUE1FOHdYY2JqQ21wb2pXQm51UUpHMW5uSk8zQ3Jmd0ZCcndQOEJ3TVBzdncwblZFSWx2dGJqTFdYLVpxUmt0SHk?oc=5",
+"date": "2026-12-29",
+"time": "11:58",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
 ],
 "tags": []
 },
@@ -506,6 +3072,20 @@
 "tags": []
 },
 {
+"title": "서울시, '한양의 수도성곽' 세계유산 등재 철회 검토",
+"source": "아이뉴스24",
+"url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KX09UaWpkOFZXVmtyZUJHbE1fVzdIZjItNGt6MWlSejI1ajdyaV9PSTV1ZnBBamdwNUk5bFJXT0R0d2JZOWVhbnhtaw?oc=5",
+"date": "2026-12-29",
+"time": "11:23",
+"first_seen": "2026-12-30",
+"units": [
+"d-heritage"
+],
+"tags": [
+"쟁점"
+]
+},
+{
 "title": "서울시 \"규제 개선 없으면 한양도성 세계유산 등재 철회\"(종합)",
 "source": "연합뉴스",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUOVhRNjJtUDNuY09XR3hCb1Q4N3VRQi1vdUtxei1rMDJxYVV5WXBMMER0NzlXNnRBWXlOTTVYbGFBNjNtcmdSb3FKVWZ2STFTU1FFUzJqVEVjZW5aaHM0NtIBYEFVX3lxTFBUOVhRNjJtUDNuY09XR3hCb1Q4N3VRQi1vdUtxei1rMDJxYVV5WXBMMER0NzlXNnRBWXlOTTVYbGFBNjNtcmdSb3FKVWZ2STFTU1FFUzJqVEVjZW5aaHM0Ng?oc=5",
@@ -589,7 +3169,8 @@
 "time": "11:05",
 "first_seen": "2026-12-29",
 "units": [
-"a-psg"
+"a-psg",
+"f-sports"
 ],
 "tags": [
 "쟁점"
@@ -635,6 +3216,18 @@
 "tags": []
 },
 {
+"title": "강유정 “예술활동증명, 서류 간소화 등 추진…불편 덜어드릴 것”",
+"source": "KBS 뉴스",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tcmVwZ3lqVFd3YTVRV0NNMWVfSDZPM0YyTVB2b2VaMUdKdXg3aUxTcy1KSjN2OWUwYjRtU1BsUks1MlZ1djNDeFRjcnpMdGpuZVgxMkFfbUwzbW8?oc=5",
+"date": "2026-12-29",
+"time": "10:59",
+"first_seen": "2026-12-30",
+"units": [
+"f-arts"
+],
+"tags": []
+},
+{
 "title": "[부산소식]부산은행, 국가유산청장 표창 등",
 "source": "뉴시스",
 "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43aVJTeGg3a00zVnpXNWdlR2xZUHp1VC1UenEyaWZWRTFYb01JZzVmcmNJcEZlbXVEbUZoMVJodUJKcXhHV3B1WmducG9LMnROeDQ2NHVRSUZSQUtNUnV0UdIBeEFVX3lxTFBpeHRUemFkeEI1MmFEdjQ5UDU1ZjY3a0RIcVBRTWNfNW5IaF81UlFvZHExRVJia1YzNENmVm1rVFMwZElTa3JyMGZvMGh2TE9fYzdlUjFZMUxENHZEcTZETDA4bC1XRVB0SmtmampPRW1KSUI5TW5oQw?oc=5",
@@ -656,6 +3249,18 @@
 "units": [
 "d-heritage",
 "f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기도체육회, ‘2026 경기도체육상 시상식’ 개최… 대상에 쇼트트랙 김길리",
+"source": "모닝투데이",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Dd09LT2VLOXNNVDh6UkQ2QzJxb3BxWndTQkwyRjhzTWRpN0xEaC1QYWNUVGRzMEtQYTNzVkhwMkg5ZzluUWRpZHdxTHkwTlZUa2I5RmdnbVdvNVZMemdBUnBIZFM4QQ?oc=5",
+"date": "2026-12-29",
+"time": "10:54",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggsports"
 ],
 "tags": []
 },
@@ -765,6 +3370,18 @@
 "tags": []
 },
 {
+"title": "경기아트센터 경기필 새 사령탑에 홍석원…말러 '거인' 객원 지휘 두 달 만에 예술감독으로",
+"source": "경기타임스 e",
+"url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xc0U2WGdFY0Rvb2dZaFhtWlVlVkQwUFc4aUo2X3RkdEtPeWczMXcyUmowZl9nQzgtUXZMV3dnR3ZBTjQwWTBqaGdVam9DY1ZyTEtPUzRiVlU5dlhfNnpNRXlaX3F2V2VOVi1wdA?oc=5",
+"date": "2026-12-29",
+"time": "10:42",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
+],
+"tags": []
+},
+{
 "title": "강유정 \"예술활동 증명, 서류 간소화·신속 처리 추진\"",
 "source": "연합뉴스",
 "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yYVkwaHAwWEhreUdYYjBOSXdZazNIbVBoM3J2V3YteTB0Y29nS2ZiQlJITHFnX0ZXUk8xUHh5UWJ1Qm1rX3RRYVlmTHVCNkZoa1lvc1owTE50QjTSAWBBVV95cUxNRWdWa0xRWmstOEozeTZ3YVFNNm5LMGVMaEZRRkstbWk4ZFA2clRtS3JoUEZRY3NWZW5FNGlleHlrY0RwWDNEUVVOZWU3UUM0dlBiZkxVZ2NGV1JVSDZnSC0?oc=5",
@@ -797,6 +3414,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-tour"
+],
+"tags": []
+},
+{
+"title": "고성오광대 이수자 5명, 국가무형유산 전승교육사 인정",
+"source": "통영신문",
+"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lTTBPdHVyY0JiT0pBdmZmQXdXaUplakpkQVhpMUFpRmFzZEdBcGdqV3NrTS1wcm5TWXcwU1NRb3ZwUjNORkVRNG5fZjZWbjBURk1UQ0I4MHhGNnNkaXByRE1YQm0xMkU3dENyaVBmbjnSAXNBVV95cUxQdUVMV05ZMjY0T1JjcllxSFNSc2JYczJzS3BiSE9iOGNSRU1oVlVZdTgzU1pVVWlTWlIyeXZQZUh0aU5YWXliMGRZRU1ndnpDeXZUNWZ2WXMxcEJXVHJDaFFvb3ZLWDY1NUFydjJPMVRnMVBJ?oc=5",
+"date": "2026-12-29",
+"time": "10:36",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
 ],
 "tags": []
 },
@@ -871,6 +3500,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "a-ggac"
+],
+"tags": []
+},
+{
+"title": "장흥군, 국정과제 인력운영 우수 지자체 선정",
+"source": "장흥신문",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51WEdhTVNGelB5YldDRVdKSmpXN0h5VzlpcV9TNDAyLTM2bUFyX1IzcTFjNEdFNXlMOHZCM0RpNFJSU3E2NTg4T3cxU3U1d283eUxzMnZkTHJVV2pVLU5IVVNzS3U5NU9QV3fSAW5BVV95cUxQbl9yenNCN0RyUlZYVDZ0WkMwRlBKVUdQTUpZSmVKMk4yY2FkX0Vzb2R2d3BkNlgyejE2NDdpdzRucm5ZRUR2dDVQMG54VW83U2cxdUo2bWJTRVJ2V1VfeGMzOGFCa1dCVFhMczJnZw?oc=5",
+"date": "2026-12-29",
+"time": "10:20",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
 ],
 "tags": []
 },
@@ -1101,6 +3742,18 @@
 "tags": []
 },
 {
+"title": "파라타항공, 中 여행업계 대상 강원 지역 팸투어 진행…“지역 관광 활성화 앞장”",
+"source": "헤럴드경제",
+"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZMGl4REszVHg0LUhqSTVkVGtPX21lZDVDSWZzSXdqUW1GUy1YQ0c1UzVLdDI2Z0xKLVg1Zm9XczNtVU1weTFzNVo2ZDU5dUVoWGhibERn?oc=5",
+"date": "2026-12-29",
+"time": "09:50",
+"first_seen": "2026-12-30",
+"units": [
+"f-tour"
+],
+"tags": []
+},
+{
 "title": "국가유산청, ‘갓’ 국가민속문화유산 지정 예고",
 "source": "뉴스미터",
 "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5aEQtcG1scGkwZTVtVC03czkwRExrdmRGa3BoSXF0N3ByeTV4dExJczFHMXNjZnNSRElXVk5hRXRFYlVNVm43d0ZtUER0N253?oc=5",
@@ -1133,6 +3786,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "a-gcon"
+],
+"tags": []
+},
+{
+"title": "부산 세계유산위원회 개최 유공 포상 91점…국가유산청, 준비·운영 백서 발간",
+"source": "이즈보험",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sRW15a0RKTUZzRVV2SElXZHloaUdFZk9QNmcwc0s5dXhObF92TEl3WXdFWW5wZnR4cFNtUm1XYUJKUlppT1pOQkpkSjZTU1M3MDZpNXJiSDZOUjg4WnNrbkV0WWhsSzJxZ0E?oc=5",
+"date": "2026-12-29",
+"time": "09:47",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
 ],
 "tags": []
 },
@@ -1173,6 +3838,18 @@
 "tags": []
 },
 {
+"title": "경콘진, 서부 경기문화창조허브 운영 성과… 입주공간 확대·콘텐츠 IP 해외 진출 지원",
+"source": "중앙뉴스타임스",
+"url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zdThTd0hpbVNEQW5hc1gtMTMxZ1BCLXk1dG4yRzVPbDJYbl85UkVILXFBcHRRcUM1ejBFZEhxR1IxM2ZQSGI4d1J2NzFCb2hlYkZaNlNTX3JtNXBMRENHd3dfbkg?oc=5",
+"date": "2026-12-29",
+"time": "09:42",
+"first_seen": "2026-12-30",
+"units": [
+"a-gcon"
+],
+"tags": []
+},
+{
 "title": "제천시체육회, ‘2026 제천시 체육인의 밤’ 개최",
 "source": "청주일보",
 "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fa0JvRkMyZEMzTmx2LVFYNWk1Mm9NMkc4bVhST3pXY0d2TkVBVFpiVHVGaWhEWVVoSDVFUENSZkVlS0stamlEaDd1VE5xY2ROenlVU21PRzhnbWR2eFR4WmhBei1pMTZHZXI0?oc=5",
@@ -1193,6 +3870,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-heritage"
+],
+"tags": []
+},
+{
+"title": "경기아트센터, 경기필 제8대 예술감독에 지휘자 홍석원 임명",
+"source": "발리볼코리아닷컴",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UdjA0enFFMUJOLUlmZUp4dTlDa2JCY3IxeWh5d0JwSEN4MjVrdXo5VUdKU05wT3dJZkNoUTFwWE5Oc0ZEVW1yS2w3Z2FhS2phTWpjMUtzd2JEQld1S09ROV81dVM5RXlOTk45WjRyQU9PYzDSAXZBVV95cUxORS16ckNHVVBBS1lWbHVLeUk1cFRldnJIa05ITzJWcmhWalhpbXZYMXVCR0JlSkY4eklfX1Z0ejZGODFtZDlSRUw4WURRUVZ1V1paTWlScHlFaFA4ZXozLXBvcF9ucjZpcVo1VjFKYkdsSWlIOVB3?oc=5",
+"date": "2026-12-29",
+"time": "09:26",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggac"
 ],
 "tags": []
 },
@@ -1297,6 +3986,34 @@
 ]
 },
 {
+"title": "국민 10명 중 9명, “한국 사람이라는 것이 자랑스럽다”",
+"source": "문화체육관광부",
+"url": "https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22936",
+"date": "2026-12-29",
+"time": "09:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"보도자료"
+]
+},
+{
+"title": "‘한중 문화로 가까이 협의체(TF)’ 출범, 문화 교류·협력 넓힌다",
+"source": "문화체육관광부",
+"url": "https://www.mcst.go.kr/kor/s_notice/press/pressView.jsp?pSeq=22935",
+"date": "2026-12-29",
+"time": "09:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"보도자료"
+]
+},
+{
 "title": "경기문화재단 실학박물관 다산정원, 마을이 함께 가꾼다",
 "source": "대한투데이",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tZzM2ZE51M0JzOURfUVFzWVBueGxndktZS3huNnd0ZUFDbFhrRHRPY1pJeDJMNGNMc1BLbi1TS1Rja3FkdG1ob2V4OXRmQ284WlRER2hHaEZZN1VTQ2lsMVFkSGdLV1BoVlE?oc=5",
@@ -1304,7 +4021,8 @@
 "time": "08:58",
 "first_seen": "2026-12-29",
 "units": [
-"a-ggcf"
+"a-ggcf",
+"f-local"
 ],
 "tags": []
 },
@@ -1580,6 +4298,32 @@
 "tags": []
 },
 {
+"title": "개관 20주년 경기도미술관, 올해 27만명 찾았다… 공립미술관 평가 도내 1위",
+"source": "더리포트",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85MjRZZ2NnaVhzNkFfWmpFcFpGd3FIOEFPaExZbXlHcS1FdFo5OE9SdE5LVC16UFBCeTh1SGR3aTlZOGZTT01iVDNpM05lc3FXdU5PcGVaRG5hZUFSYjF1YXh0ZXgyZFVhUDItZGZ3?oc=5",
+"date": "2026-12-29",
+"time": "02:37",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggcf"
+],
+"tags": []
+},
+{
+"title": "김승기 도의원, 학부모 부담에 의존하는 학교 운동부 구조 바꾼다",
+"source": "광명지역신문",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BNFQzeG8wSFBLcVRjOXI5VHhrMEk5QlU4d2luRU9sNUxxZkhpZlZyYm04QXhEdklDa0M4cThHV2xUX29zalMwVUpNWmNpS2VfenM2dklfMktyaTVjYTdHNFJXd0kzUdIBakFVX3lxTE5GVzJpLW9FTmd2TGxyeW91REdjc1lYTHkwYXRZaXVDMU1Hcm8taHFJRTk2UzFTOVktYlNJd1BySm1JVU9CWnBhcldZSmdLa2o5djZqNGdaTHczVnl0ZGhBeHBJeldLelFqcVE?oc=5",
+"date": "2026-12-29",
+"time": "02:23",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": [
+"의회"
+]
+},
+{
 "title": "전남광주시, 관광업계와 손잡고 지역관광 도약 모색",
 "source": "브레이크뉴스",
 "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBlMXIweHRabXlONDJVWFl3SERiUUduSDQ5QWRsNmkwT2xnaFJyWTR3WTN4U3hGRnV2OE0zTnhRcWNkWHFlOFRjUQ?oc=5",
@@ -1588,6 +4332,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-tour"
+],
+"tags": []
+},
+{
+"title": "'K-콘텐츠 토큰증권 최고위 과정' 1기 종강…\"화이부동으로 콘텐츠 생태계 만들자\"",
+"source": "금융계",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uQWVKdXhRelYxVlgxdjRCNUFJdW5hVzU5V3hRZ1pzZXc4NDNuRGRhMUhOd0VIcGxhdHdRcFZ5d1lmR2FZeE4ydlpqMGNFNzlvUmlTOWRRSWdCZDI0TVNzMGF3VWNnQ3c?oc=5",
+"date": "2026-12-29",
+"time": "00:15",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
 ],
 "tags": []
 },
@@ -1700,6 +4456,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-heritage"
+],
+"tags": []
+},
+{
+"title": "제천시체육회, 체육인의 밤 개최… 유공자 500여 명 감사·격려",
+"source": "충청뉴스큐",
+"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtT25nc25qYWdlN29RUDVaTDBxQ3JXVFhmZlFQTjJzZWNHN3ZtdmtiMHgyaTlmNjhrZF9BUVVsRVQwaElhU2FWelJsUFZsTEhOVXViS0lvN2xMNHlVNWc?oc=5",
+"date": "2026-12-28",
+"time": "21:14",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
 ],
 "tags": []
 },
@@ -2091,6 +4859,18 @@
 "tags": []
 },
 {
+"title": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 “더 나빠질 것”…최우선 국정과제 ‘민생경제 활성화’",
+"source": "스트레이트뉴스",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1USHdRVXhxaVRQejFqZy0wZDRxUUJJYXBDb1BqTUhualU2R2dOZlY2YWU4QkEzQUJFN0NjenVGd1licUhwb2g0RWtDY1d3b2pWNFU1R0FDY05YRkVjQ0FUMTRJbUxlWkJOVU9LQ3czQzBXdTjSAXdBVV95cUxNdUxUZWtzZ2xOaldyVkJpdnEtLVZ3ZS1vYUJSQVZXWndPRmlzTjRGX0lXWkpsM3ZqXzFIWnoxazdCWm12S1YtUWhubUEtdnE3ckdrc1BtTHlRS29WYTZHRHVBTUlXZWowUkVHVTBDVmhHS2Q3N2dFQQ?oc=5",
+"date": "2026-12-28",
+"time": "17:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
 "title": "전남장애인체육회, 생활체육 성과평가 최고등급 ‘S’ 획득",
 "source": "남도일보",
 "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlVjhYOGNkblBmak52emVQTjlxVXlSLW5TSFE2dmlZMXl1Ujd1LXF6NVc1WUMxRzc4bzJIMkpwRzhfbFN2N01KWExRQ3ZPOFJZTGllMU04dEtyZlVZcWtGb01uZGVhbnowNk5GbNIBcEFVX3lxTFBUV0xFRFpGamNhazlOcDJfWFp4WkZfejhvQVp5Rk1wNFRXNWlPcHZzVlV1cXI4eW9XYnk3MGRVY2pSYkV6bzRjOGlnR2lhWHl1SXF2SGxGN1JIUFBPT2k5UnlaOHJ2LTlJMjlmVE5VQlI?oc=5",
@@ -2099,6 +4879,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-sports"
+],
+"tags": []
+},
+{
+"title": "정명근 화성시장, 2027 전국체전 성공 개최 ‘시동’…400명 운영위원회 출범",
+"source": "비욘드포스트",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkYzAwUXA1ZDNra1p2ZURtT25SUndNRkNxN2tURkJCbVN3NlQyNVNjZF9tVHR6eUt6STRUa3JrWTVBTmdzd3FnMHRERnZGZ2lHRnVNRVFwRG85RmkyV2lnblJSbXNKd3R3d3NyeW43bXVEcF9LamtjRVZBbUE?oc=5",
+"date": "2026-12-28",
+"time": "16:54",
+"first_seen": "2026-12-30",
+"units": [
+"d-games"
 ],
 "tags": []
 },
@@ -2321,6 +5113,18 @@
 "tags": [
 "쟁점"
 ]
+},
+{
+"title": "[정책안전리포트]저체온증 79.7%, 고령층 57.4% 집중…연말 한랭질환 주의 당부 겨울철 생활체육 동절기 안전 정책과 한랭질환 예방 수칙",
+"source": "스포츠 피플 타임즈",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Tdm5fWUtsa0RnOTlKLXVQcDcxLVpjTU56WnpZMnhLMmw5V21Wd1d1eExRRGZFRTZpT00xVFBWM1E3WU1YdElXWmRBMTFzRWphU0tOMjQwQnVDRC1JTW56cFB6YUF2MTlEY1FBaDdRb2daQjjSAXdBVV95cUxOaWlJOHZHZTZLX0x5ZmpEVk8tZzJuUUNNOC15YmU1VGdHWVU1aE92R3J1MTZxWmRnT2tQdm9oZWRKZVVJaXEyMGZBOEd4bFN2VWNGam8wdGd4XzFUdzc1ZUp5SEFfR243c1ltWTFBMnFLbm9jakNGSQ?oc=5",
+"date": "2026-12-28",
+"time": "15:32",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
 },
 {
 "title": "김해시, 역사 문화도시 '고도' 도전…\"가야왕도 위상 높인다\"",
@@ -2569,6 +5373,18 @@
 "tags": []
 },
 {
+"title": "?학교체육진흥법 시행령? 개정안 국무회의 통과",
+"source": "서울Pn",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIWExhZ2JvZHRqODFzTVJMalVNM19XNlpFZU1Yc1FQZVhXdlNhZ1VHMXN2dDhOWUZ4OEFpdU1jdGIyWS1QYUtKSzdFeWxELUhIaUkxZ285ZEhrRFdOVmhZem9zSW96ZmxRMno3NURJTWdLWlF4aDhnREY1TQ?oc=5",
+"date": "2026-12-28",
+"time": "13:59",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
 "title": "경기문화재단, 개관 20주년 경기도미술관 '2026년 관람객 27만 명' 공립미술관 평가 경기도 1위",
 "source": "산경일보",
 "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzaDNRaDZOek9pSmRKazhaYmg2RjVMXzB3Q09hSjZ1UDUyWWhOLUhlTW9Gdy1kblY2bGZLTkFOZkZIZXFrN3JkeWxhSEdMMWJjaS01MXNlV3pOakVNUzZlLVRhTGNyU0U4X3RGWUVmWkg?oc=5",
@@ -2721,6 +5537,18 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-policy"
+],
+"tags": []
+},
+{
+"title": "메타툰, 대통령 표창 등 2026년 5관왕 달성...3대 혁신 인증·글로벌 웹툰 IP 경쟁력 입증",
+"source": "비욘드포스트",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FbXhHYzM4ZHM2dGNNUXRZc2ZHakgzZC1JbjlySkNVcFMzNkd3cmJLTnppbGpwMHdCMG9OREYtOVdMbUhHU0s5WTBGcmlNVGU3WUpnSE93Ync0cmp5ei1aeDhmSEtCT2tMZG02UU9RbEwtc1hIUWNVc0UzYUg?oc=5",
+"date": "2026-12-28",
+"time": "12:10",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
 ],
 "tags": []
 },
@@ -3369,6 +6197,18 @@
 ]
 },
 {
+"title": "2027년 새롭게 확대되는 ‘청년문화패스’, 대상·분야부터 신청 방법까지 한눈에! 📑",
+"source": "블로그",
+"url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2Z2Y0ejA4RFpUUzVsVWRKNHNYYVg5V0FLZy1rTjA3N1M5LUU5Q25VR2lwY3ZYdjMzVGFDWG9KMjVDY0RYbERVMVk5LVpxLVdvbGZ5YmpYTGdXbWM?oc=5",
+"date": "2026-12-27",
+"time": "20:33",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
 "title": "문체부, 내년 지역 국제대회 23개 지원…전체 예산 80억 원",
 "source": "이즈보험",
 "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80MVRoTVJuQTZCbVJGNFRxVzVFRlFNc2w2Y2pUWHN4NG9xTEpWZ0dTdjR3TU14WG9TeFFTdVVfeWtqanJuNUswTF9YaW82SU5wVWpuakl0azBUanJ0cUM5OHM1RWVyRklzY1E?oc=5",
@@ -3415,6 +6255,30 @@
 "first_seen": "2026-12-29",
 "units": [
 "f-heritage"
+],
+"tags": []
+},
+{
+"title": "학교체육시설을 시민들과 함께…27개교로 확대해 개방",
+"source": "일간경인",
+"url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9mQTQycTRWT1VhXzItc2J0dGcydkZ5Y2FFQ0lKZDkwZ2JFcUpHRVVQNGlkaWk5dTYwclY4MnBTZWlJdGxS?oc=5",
+"date": "2026-12-27",
+"time": "18:39",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
+],
+"tags": []
+},
+{
+"title": "제주 공립미술관 7곳 중 4곳 문체부 평가인증 탈락",
+"source": "한라일보",
+"url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UWmFlb1FORDV5Rl9hT1VNdlVfVURZQTFmalROVlQ2MEV0Z19KcnVsTkRiZUhwcl9fd3JXeFl0WVhxWFEyejg3TUY4Qi14UV8xY2ZLYmxkSXh5NllVQUNLYnlIRlRFWWUz?oc=5",
+"date": "2026-12-27",
+"time": "18:01",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
 ],
 "tags": []
 },
@@ -3713,6 +6577,18 @@
 "tags": []
 },
 {
+"title": "충청향우회·용인대성호태권도학원, 취약계층 위한 식료품·생필품 기탁",
+"source": "뉴스파이어",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jT3o5NEE1ZU5xcFFYRmJSRk1rOERKODlJclVTTldIVjJMR05xWEVvVGdxZkNyVWFnWkpEcUt1azg4R0hpQjRxNEkzT2gzbnFhejI3R2FyTThHWjRUbFdiUEU3VW1ENW55VFNqV2ZCYw?oc=5",
+"date": "2026-12-27",
+"time": "07:10",
+"first_seen": "2026-12-30",
+"units": [
+"a-ggsports"
+],
+"tags": []
+},
+{
 "title": "영·호남 7개 가야고분군서 내년 세계유산축전...올해 3만8000명 찾아",
 "source": "중앙일보",
 "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VNkE3bllKMWlodUVFTnFVaUJYNzdXc2xZMmVDYlh1YmhrQXFvTnJKY2RHcmhyRFVObFZ0SWZ1Zi0ycHJUQjdUUWlTUHBfVE1Nd3pETTVB?oc=5",
@@ -3817,6 +6693,18 @@
 "first_seen": "2026-12-27",
 "units": [
 "a-ggsports"
+],
+"tags": []
+},
+{
+"title": "포항시체육회, ‘2026 포항체육인의 밤’ 성료… 체육대상 김병오 수영연맹 회장",
+"source": "스트레이트뉴스",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95WmFFbllScGRZSlJZLVE0eUdKS1ZHQTBDVFl3VHdEdUhaMkp0dHBIRGFkTUJOMHBUR2ZZM3B3em5KLTlqanlKVlZFMHNyOHlZVGxoelV6ZlJkMmsyVkNCZ3dka1VzcHZFbWtGY2JpUDUxOHPSAXdBVV95cUxPWGp4TXFVNkk3NmRmQlB0NFdPRjRjc0p6eDNyM2Y0Z1JaekFqRkNiU2poeUluTjFPemQ4azdpcTdTekJwdzVYVUdtT0p6TnM2YkZCZEh1UE8ycGtzazB0akdWZkpZZUxKZUdpY3otdzh4V2FDbFd6TQ?oc=5",
+"date": "2026-12-26",
+"time": "17:00",
+"first_seen": "2026-12-30",
+"units": [
+"f-sports"
 ],
 "tags": []
 },
@@ -4718,6 +7606,18 @@
 "date": "2026-12-24",
 "time": "17:44",
 "first_seen": "2026-12-28",
+"units": [
+"f-policy"
+],
+"tags": []
+},
+{
+"title": "취약계층 13만원 지원 '문화누리카드' 12월까지 모두 사용하세요",
+"source": "에이블뉴스",
+"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12bkd2d2Zzcm4xN21BanBZMXpqNGZlQkExVkVTaVM0R2xZd1pSN3BJQ3B5UXAtdFN6R1VoTXVrT25XNUpXTVRWVjR4bUFQdUltYUdNelh0RnFpQ2FMbkRtTzJCMFhOQ2dhZTZUQXNB0gFyQVVfeXFMTk5xbktNSVV5Z1BtT3czN0VaWV81c29vN2o2ZFZUdVRMSEJEdWNSaUhiNkZPQXQwQTVWREgtUW1lek5kcTR4cWFXYUlIMy1aSjE4LVcxLUVnclZtRG83dGp5cHExM0U3aFNyd1JpRkljNktB?oc=5",
+"date": "2026-12-24",
+"time": "17:44",
+"first_seen": "2026-12-30",
 "units": [
 "f-policy"
 ],
@@ -6272,6 +9172,18 @@
 "tags": []
 },
 {
+"title": "구리시, 세계유산 동구릉 일대 역사문화특구 조성 검토",
+"source": "여성신문",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsa0RldXhVMHFqY2pidEI3Wm4yelVPRXBLRU9RM1pmQnA3WTAwQmVXX0VYUGt0QlpOYTFYY3I5YTBZWXctOTEybnhXM2xMdnhvblVFU0NQbkdSUFhvYXpYUU02QTRvLWE4VnRORzZWNNIBc0FVX3lxTE1sbHhQalNCZnU0YVhHOW1LOUZnNzR0RUJ1cncyQ1BQVTZuVUhCTzA1ZGMtR1EyRnBHeTVsY0FOWW9NT21TRjRGYmN6ZXlFaDZmYlM3YTQxeEFkVVcxZ184OTNjOU81eXFqdnMyMkw1SUUySms?oc=5",
+"date": "2026-12-23",
+"time": "21:32",
+"first_seen": "2026-12-30",
+"units": [
+"f-heritage"
+],
+"tags": []
+},
+{
 "title": "장흥군, 국정과제 인력운영 우수 지방정부 선정…특교세 1억4천만 원 확보",
 "source": "일등방송",
 "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UXzJ2N25kZ1JIWGpyRkYwNE1GUlRsajNaWi1OZS1jYlJfMFBVZ1NmVjFKSDFQZndGUmxkYXJPd1JaV2hz?oc=5",
@@ -6292,6 +9204,18 @@
 "first_seen": "2026-12-24",
 "units": [
 "f-policy"
+],
+"tags": []
+},
+{
+"title": "7천만 여객의 설렘·이별 교차하는 곳 ‘인천공항’ [K-콘텐츠로 보는 인천·(12·끝)]",
+"source": "경인일보",
+"url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpdE9jaFFYWWxTbEY2RHZfUnVtVnR2bU51VjhDY1NiNy12MlBMbnFHdm44N3Zzc3k1UmRxbllaeU9CRDRnQ1Y5aUJNbU5Yc1p2eUE?oc=5",
+"date": "2026-12-23",
+"time": "20:41",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
 ],
 "tags": []
 },
@@ -6910,6 +9834,20 @@
 "tags": []
 },
 {
+"title": "문체부, 국악계 성 비위 '무관용 원칙' 명문화…징계 감경 금지",
+"source": "아시아경제",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LN2EtYlNlNk5TWFdyZzRVX1o3WWp6RmEyS0N1dnJqSmJ0YlZQaVktOGNfdnd1NDRZQW9yYVRnQ1RydDRnVEdKMlhEelh5aW5mSmVncmNadFdmcmdTZHUzdw?oc=5",
+"date": "2026-12-23",
+"time": "16:24",
+"first_seen": "2026-12-30",
+"units": [
+"f-policy"
+],
+"tags": [
+"쟁점"
+]
+},
+{
 "title": "한국도자재단, 도예인 150명과 간담회…내년 전시·판로 지원 확대",
 "source": "뉴스N연합",
 "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE80T1JBYlZzUEloZkVhRjZqR0FLZmV6anNFam12X0FHYlpiRy15ZWlJb1FEU0JuaGRMMEZWNTA3SFA2N1hGVng3RXNkd3Z0Rnc?oc=5",
@@ -7204,6 +10142,18 @@
 "first_seen": "2026-12-24",
 "units": [
 "f-sports"
+],
+"tags": []
+},
+{
+"title": "제30회 춘사국제영화제 최연소 조직위원장에 선준민 라셀릭 대표 선임",
+"source": "한국경제",
+"url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uVVBKN0w0RVNxRnY4b0ZSaGM0TXoxRVBJeTZKRG8xLU8wNDRScVhDY1otRlI4ek03ZEthUEpHTkZaNXJ2UlZVV256N0pndUYyaFp5UzZRVjYtUQ?oc=5",
+"date": "2026-12-23",
+"time": "15:10",
+"first_seen": "2026-12-30",
+"units": [
+"f-contents"
 ],
 "tags": []
 },
@@ -227271,30 +230221,6 @@
 "source": "인사이트",
 "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tVE9LSWU4bjVZandLTmlndDBIb3lCZXJmZHlpVjl1NFpzNVNhbXNFb3RQTkItaTZnQW5nX0djV1BrSzFlcGdTVkFIMUMzdw?oc=5",
 "date": "2025-11-25",
-"time": "17:00",
-"first_seen": "2026-10-19",
-"units": [
-"a-ggsports"
-],
-"tags": []
-},
-{
-"title": "용인 태권도장 불법촬영 피해자 20명 넘어…영상 일부 해외 유출",
-"source": "중앙일보",
-"url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wMXBHR0NXY2g4bmpSazZabEtZUTZpU1hYQ05Edm9EQmNCZ04xamtOUjA3NDVfMFl5UGFGejNBQUE2UFpQc3V2X19tVWhQUnpCQ0FXaGJR?oc=5",
-"date": "2025-11-24",
-"time": "17:00",
-"first_seen": "2026-10-19",
-"units": [
-"a-ggsports"
-],
-"tags": []
-},
-{
-"title": "단독 태권도장 탈의실 불법촬영 피해자 20여 명...\"영상 유출\"",
-"source": "YTN",
-"url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JS2t4Y1cxOGV3aWZqT0NfZzNBSWJrVk9iTGZ1TUFnRkhHVk4wbUJoamgtNGhUNkFITnJBX2J1eGVSLXFPY1hQWTVlTUQtV3pmdmpQNXBIQjlHTXFqRnc?oc=5",
-"date": "2025-11-24",
 "time": "17:00",
 "first_seen": "2026-10-19",
 "units": [
